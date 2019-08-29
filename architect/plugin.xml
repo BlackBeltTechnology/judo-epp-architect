@@ -86,7 +86,8 @@
 	</perspectiveExtension>
 	</extension>
 
-<extension
+
+<!--extension
       point="org.eclipse.ui.activities">
     <activity
          id="new.general.project.disable"
@@ -97,6 +98,6 @@
          isEqualityPattern="true"
          pattern="org.eclipse.ui.ide/org.eclipse.ui.wizards.new.project">
    </activityPatternBinding>
-</extension>
+</extension-->
 
 </plugin>
