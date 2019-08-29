@@ -1,2 +1,2 @@
 #!/bin/bash
-xdg-desktop-menu uninstall judo-designer.desktop
+xdg-desktop-menu uninstall judo-architect.desktop

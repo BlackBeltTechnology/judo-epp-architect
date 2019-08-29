@@ -30,7 +30,7 @@ cat << EOF > $DESKTOP_FILE
 [Desktop Entry]
 Version=1.0
 Encoding=UTF-8
-Name=Judo Designer
+Name=Judo Architect
 Keywords=judo, architect, uml, modeler
 Comment=Judo Eclipse EPP Architect
 Type=Application

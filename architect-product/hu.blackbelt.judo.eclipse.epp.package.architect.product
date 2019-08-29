@@ -285,8 +285,7 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.jdt.source" installMode="root"/>
       <feature id="org.eclipse.emf.codegen.ecore" installMode="root"/>
       <feature id="org.eclipse.emf.mapping.ecore.source" installMode="root"/>
-      <feature id="hu.blackbelt.judo.eclipse.epp.package.designer.feature" installMode="root"/>
-      <feature id="hu.blackbelt.judo.eclipse.epp.package.developer.feature" installMode="root"/>
+      <feature id="hu.blackbelt.judo.eclipse.epp.package.architect.feature" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.spreadsheets.excel.feature" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.spreadsheets.google.feature" installMode="root"/>
       <feature id="org.eclipse.xsd.editor" installMode="root"/>
