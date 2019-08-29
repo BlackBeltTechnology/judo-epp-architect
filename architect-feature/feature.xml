@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="hu.blackbelt.judo.eclipse.epp.package.architect.feature"
+      label="Judo EPP Architect Feature"
+      version="1.0.0.qualifier"
+      provider-name="BlackBelt Technology"
+      plugin="hu.blackbelt.judo.eclipse.epp.package.architect"
+      license-feature="org.eclipse.license"
+      license-feature-version="0.0.0">
+
+   <description url="https://github.com/BlackBeltTechnology/judo-epp-architect">
+      %description
+   </description>
+
+   <copyright>
+      %copyright
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <plugin
+         id="hu.blackbelt.judo.eclipse.epp.package.architect"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"/>
+
+</feature>

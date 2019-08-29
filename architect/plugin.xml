@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         id="product"
+         name="Judo Architect IDE"
+         point="org.eclipse.core.runtime.products">
+      <product
+            application="org.eclipse.ui.ide.workbench"
+            name="Judo Architect">
+         <property
+               name="appName"
+               value="Judo Architect">
+         </property>
+         <property
+               name="aboutText"
+               value="Specified in the plugin.xml of the branding plugin.">
+         </property>
+         <property
+               name="startupForegroundColor"
+               value="FF5800">
+         </property>
+         <property
+               name="startupMessageRect"
+               value="7,265,320,20">
+         </property>
+         <property
+               name="startupProgressRect"
+               value="2,290,448,10">
+         </property>
+         <property
+               name="aboutImage"
+               value="eclipse_lg.png">
+         </property>
+<!--         <property
+               name="windowImages"
+               value="judo-icon16.png,judo-icon32.png,judo-icon48.png,judo-icon256.png">
+         </property> -->
+         <property
+              name="introBrandingImage"
+              value="product:intro-judo.png">
+         </property>
+         <property
+               name="introTitle"
+               value="Welcome to the Judo Architect">
+         </property>
+         <property
+               name="introBrandingImageText"
+               value="Judo Architect">
+         </property>
+         <property
+               name="applicationXMI"
+               value="org.eclipse.platform/LegacyIDE.e4xmi">
+         </property>
+         <property 
+               name="cssTheme"
+               value="org.eclipse.e4.ui.css.theme.e4_default">
+         </property>
+         <property
+               name="applicationCSSResources" 
+               value="platform:/plugin/org.eclipse.ui.themes/images/"> 
+         </property>
+         <property
+               name="introDescription-root"
+               value="Get Started...">
+         </property>
+         <property
+               name="buildIdLocation"
+               value="0,220">
+         </property>
+         <property
+               name="buildIdSize"
+               value="293,40">
+         </property>
+         <property
+               name="preferenceCustomization"
+               value="plugin_customization.ini">
+         </property>
+      </product>
+   </extension>
+    <!-- Make sure the 'launch' action sets are available with the modeling perspective, see bug 5180 -->
+   <extension point="org.eclipse.ui.perspectiveExtensions">
+	<perspectiveExtension targetID="org.eclipse.sirius.ui.tools.perspective.modeling">
+		<actionSet id="org.eclipse.debug.ui.launchActionSet">
+		</actionSet>
+	</perspectiveExtension>
+	</extension>
+
+<extension
+      point="org.eclipse.ui.activities">
+    <activity
+         id="new.general.project.disable"
+         name="Disable New General Project">
+   </activity>
+   <activityPatternBinding
+         activityId="new.general.project.disable"
+         isEqualityPattern="true"
+         pattern="org.eclipse.ui.ide/org.eclipse.ui.wizards.new.project">
+   </activityPatternBinding>
+</extension>
+
+</plugin>
