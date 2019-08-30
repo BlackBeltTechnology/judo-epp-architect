@@ -214,7 +214,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.eef.ext.widgets.reference.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.xcore.ui" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.xcore.source" installMode="root"/>
-      <feature id="org.eclipse.linuxtools.changelog.java" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.source" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ocl" installMode="root"/>
       <feature id="org.eclipse.emf.codegen.ui" installMode="root"/>
@@ -306,7 +305,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.emfatic" installMode="root"/>
       <feature id="org.eclipse.gmf" installMode="root"/>
       <feature id="de.jcup.asciidoctoreditor" installMode="root"/>
-      <feature id="org.eclipse.linuxtools.changelog" installMode="root"/>
       <feature id="org.eclipse.emf.mapping.ecore.editor.source" installMode="root"/>
       <feature id="org.eclipse.emf.mwe.ui.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ide.xtext" installMode="root"/>
@@ -314,7 +312,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.transaction" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.user.ui.source" installMode="root"/>
       <feature id="org.eclipse.xtext.xbase" installMode="root"/>
-      <feature id="org.eclipse.linuxtools.changelog.source" installMode="root"/>
       <feature id="org.eclipse.emf.common.source" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ide.eef.source" installMode="root"/>
       <feature id="org.eclipse.emf.edit.ui" installMode="root"/>
@@ -337,7 +334,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.epsilon.emc.spreadsheets.feature" installMode="root"/>
       <feature id="org.eclipse.emf.examples" installMode="root"/>
       <feature id="org.eclipse.epsilon.hutn.dependencies.feature" installMode="root"/>
-      <feature id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature" installMode="root"/>
       <feature id="org.eclipse.eef.ext.widgets.reference.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.edit" installMode="root"/>
       <feature id="org.eclipse.emf.validation" installMode="root"/>

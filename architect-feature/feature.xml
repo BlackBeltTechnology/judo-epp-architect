@@ -441,10 +441,6 @@
          version="0.0.0"/>
 
    <includes
-         id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature"
-         version="0.0.0"/>
-
-   <includes
          id="org.eclipse.epsilon.emc.spreadsheets.excel.feature"
          version="0.0.0"/>
 
@@ -594,18 +590,6 @@
 
    <includes
          id="org.eclipse.license"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.linuxtools.changelog"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.linuxtools.changelog.java"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.linuxtools.changelog.source"
          version="0.0.0"/>
 
    <includes
