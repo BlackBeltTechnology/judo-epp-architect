@@ -420,6 +420,7 @@
                                 **Branch:** ${env.WERCKER_GIT_BRANCH}
                                 **Maven repository:** https://nexus.blackbelt.cloud/#browse/browse:maven-judo-release:hu%2Fblackbelt%2Feclipse%2F${project-shortname}
                                 **Wercker:** https://app.wercker.com/${project-repositoryId}/runs/build/${env.WERCKER_RUN_ID}
+                                **P2:** https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/
                                 **Download:**
                                 ***MacOS***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-macosx.cocoa.x86_64.tar.gz
                                 ***Linux***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-linux.gtk.x86_64.tar.gz
@@ -466,7 +467,7 @@
                         <version>2.0.0</version>
                         <executions>
                             <execution>
-                                <id>upload-respoitory</id>
+                                <id>upload-products</id>
                                 <phase>deploy</phase>
                                 <goals>
                                     <goal>upload</goal>
@@ -474,11 +475,27 @@
                                 <configuration>
                                     <serverId>blackbelt-nexus-distribution</serverId>
                                     <fromDir>${basedir}/architect-product/target/products</fromDir>
-                                    <includes>*/**</includes>
+                                    <includes>*.tar.gz,*.zip</includes>
                                     <url>dav:https://nexus.blackbelt.cloud/repository/p2-judo</url>
                                     <toDir>${project-shortname}/${project.version}</toDir>
                                 </configuration>
                             </execution>
+                            <!--
+                            <execution>
+                                <id>upload-repository</id>
+                                <phase>deploy</phase>
+                                <goals>
+                                    <goal>upload</goal>
+                                </goals>
+                                <configuration>
+                                    <serverId>blackbelt-nexus-distribution</serverId>
+                                    <fromDir>${basedir}/architect-product/target/repository</fromDir>
+                                    <includes>*/**</includes>
+                                    <url>dav:https://nexus.blackbelt.cloud/repository/p2-judo</url>
+                                    <toDir>${project-shortname}/${project.version}</toDir>
+                                </configuration>
+                            </execution> -->
+
                         </executions>
                     </plugin>
                 </plugins>
