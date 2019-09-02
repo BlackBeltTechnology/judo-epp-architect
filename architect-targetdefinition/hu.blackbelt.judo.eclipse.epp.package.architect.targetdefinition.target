@@ -4,7 +4,7 @@
   <locations>
   	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="http://download.eclipse.org/cbi/updates/license"/>
-		  <unit id="org.eclipse.license.feature.group" version="2.0.1.v20180423-1114"/>
+		  <unit id="org.eclipse.license.feature.group" version="1.0.1.v20140414-1359"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
@@ -40,7 +40,8 @@
 		  <unit id="org.eclipse.linuxtools.changelog.java.feature.group" version="7.3.0.201906121603"/>
 		  <unit id="org.eclipse.linuxtools.changelog.source.feature.group" version="7.3.0.201906121603"/>
 		  <unit id="org.eclipse.mat.chart.feature.feature.group" version="1.9.0.201906050844"/>
-		  <unit id="org.eclipse.mat.feature.feature.group" version="1.9.0.201906050844"/>
+		  <unit id="org.eclipse.mat.feature.feature.group" version="1.9.0.201906050844"/>		  
+		  <unit id="org.eclipse.emf.ecoretools.sdk.feature.group" version="3.3.1.201905160933"/>
 	  </location>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="http://download.eclipse.org/epsilon/updates"/>

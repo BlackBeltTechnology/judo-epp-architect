@@ -405,6 +405,8 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.sirius.runtime.ide.xtext.source" installMode="root"/>
       <feature id="org.eclipse.emf.databinding" installMode="root"/>
       <feature id="org.eclipse.sirius.samples.properties.feature" installMode="root"/>
+      <feature id="org.eclipse.emf.ecoretools.design" installMode="root"/>
+      <feature id="org.eclipse.emf.ecoretools.sdk" installMode="root"/>
    </features>
 
    <configurations>

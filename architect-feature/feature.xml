@@ -836,6 +836,14 @@
          id="org.eclipse.xtext.xtext.ui.graph"
          version="0.0.0"/>
 
+   <includes
+         id="org.eclipse.emf.ecoretools.design"
+         version="0.0.0"/>
+
+   <includes
+         id="org.eclipse.emf.ecoretools.sdk"
+         version="0.0.0"/>
+
    <plugin
          id="hu.blackbelt.judo.eclipse.epp.package.architect"
          download-size="0"
