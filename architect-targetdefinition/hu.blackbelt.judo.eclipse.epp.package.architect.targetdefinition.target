@@ -4,7 +4,7 @@
   <locations>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <!--repository location="file:/Project/judo-ng-macbook/eclipse/judo-epp-common/common-site/target/repository/"/-->
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-epp-common/4.12.0.develop_00009"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-epp-common/4.12.0.develop_00011"/>
 		  <unit id="de.jcup.asciidoctor.converter.feature.group" version="1.0.3"/>
 		  <unit id="de.jcup.asciidoctoreditor.feature.group" version="2.0.3"/>
 		  <unit id="org.eclipse.acceleo.query.feature.group" version="6.0.8.201902261618"/>
@@ -103,7 +103,6 @@
 		  <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="1.5.1.201809302027"/>
 		  <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="1.5.1.201809302027"/>
 		  <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dependencies.feature.feature.group" version="1.5.1.201809302027"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature.feature.group" version="1.5.1.201809302027"/>
 		  <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="1.5.1.201809302027"/>
 		  <unit id="org.eclipse.epsilon.emf.dt.dependencies.feature.feature.group" version="1.5.1.201809302027"/>
 		  <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="1.5.1.201809302027"/>
@@ -199,66 +198,74 @@
 		  <unit id="org.eclipse.xtext.xbase.lib.feature.group" version="2.18.0.v20190603-0732"/>
 		  <unit id="org.eclipse.xtext.xtext.ui.feature.group" version="2.18.0.v20190603-1516"/>
 		  <unit id="org.eclipse.xtext.xtext.ui.graph.feature.group" version="2.18.0.v20190603-1516"/>
+		  <unit id="com.ianbrandt.tools.m2e.mdp.feature.feature.group" version="0.0.4.201409291703"/>
+		  <unit id="org.eclipse.egit.feature.group" version="5.5.1.201910021850-r"/>
+		  <unit id="org.eclipse.egit.source.feature.group" version="5.5.1.201910021850-r"/>
+		  <unit id="org.eclipse.epp.mpc.feature.group" version="1.7.7.v20190521-1752"/>
+		  <unit id="org.eclipse.jgit.feature.group" version="5.5.1.201910021850-r"/>
+		  <unit id="org.eclipse.jgit.http.apache.feature.group" version="5.5.1.201910021850-r"/>
+		  <unit id="org.eclipse.jgit.lfs.feature.group" version="5.5.1.201910021850-r"/>
+		  <unit id="org.eclipse.jgit.ssh.apache.feature.group" version="5.5.1.201910021850-r"/>
 	  </location>
 	  
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/epsilon-runtime-eclipse/1.2.0.develop_00012/"/>
-		  <unit id="hu.blackbelt.epsilon.runtime.feature.feature.group" version="1.2.0.develop_00012"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/epsilon-runtime-eclipse/1.2.0.develop_00013/"/>
+		  <unit id="hu.blackbelt.epsilon.runtime.feature.feature.group" version="1.2.0.develop_00013"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/emf-genmodel-generator/1.0.0.develop_00023/"/>
-		  <unit id="hu.blackbelt.eclipse.emf.genmodel.generator.feature.feature.group" version="1.0.0.develop_00023"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/emf-genmodel-generator/1.0.0.develop_00025/"/>
+		  <unit id="hu.blackbelt.eclipse.emf.genmodel.generator.feature.feature.group" version="1.0.0.develop_00025"/>
 	  </location>
 	  
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-genmodel-generator/1.0.0.develop_00017/"/>
-		  <unit id="hu.blackbelt.judo.eclipse.emf.genmodel.generator.feature.feature.group" version="1.0.0.develop_00017"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-genmodel-generator/1.0.0.develop_00018/"/>
+		  <unit id="hu.blackbelt.judo.eclipse.emf.genmodel.generator.feature.feature.group" version="1.0.0.develop_00018"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-esm/1.0.0.develop_00068"/>
-		  <unit id="hu.blackbelt.judo.meta.esm.feature.feature.group" version="1.0.0.develop_00068"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-esm/1.1.0.develop_00160"/>
+		  <unit id="hu.blackbelt.judo.meta.esm.feature.feature.group" version="1.1.0.develop_00160"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-asm/1.0.0.develop_00104"/>
-		  <unit id="hu.blackbelt.judo.meta.asm.feature.feature.group" version="1.0.0.develop_00104"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-asm/1.0.0.develop_00128"/>
+		  <unit id="hu.blackbelt.judo.meta.asm.feature.feature.group" version="1.0.0.develop_00128"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-psm/1.0.0.develop_00325"/>
-		  <unit id="hu.blackbelt.judo.meta.psm.feature.feature.group" version="1.0.0.develop_00325"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-psm/1.0.0.develop_00401"/>
+		  <unit id="hu.blackbelt.judo.meta.psm.feature.feature.group" version="1.0.0.develop_00401"/>
 	  </location>
 	  	  	  
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-measure/1.0.0.develop_00050"/>
-		  <unit id="hu.blackbelt.judo.meta.measure.feature.feature.group" version="1.0.0.develop_00050"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-measure/1.0.0.develop_00064"/>
+		  <unit id="hu.blackbelt.judo.meta.measure.feature.feature.group" version="1.0.0.develop_00064"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-jql/1.0.0.develop_00046"/>
-		  <unit id="hu.blackbelt.judo.meta.jql.feature.feature.group" version="1.0.0.develop_00046"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-jql/1.0.0.develop_00050"/>
+		  <unit id="hu.blackbelt.judo.meta.jql.feature.feature.group" version="1.0.0.develop_00050"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-rdbms/1.0.0.develop_00089"/>
-		  <unit id="hu.blackbelt.judo.meta.rdbms.feature.feature.group" version="1.0.0.develop_00089"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-rdbms/1.0.0.develop_00103"/>
+		  <unit id="hu.blackbelt.judo.meta.rdbms.feature.feature.group" version="1.0.0.develop_00103"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-liquibase/1.0.0.develop_00035"/>
-		  <unit id="hu.blackbelt.judo.meta.liquibase.feature.feature.group" version="1.0.0.develop_00035"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-liquibase/1.0.0.develop_00048"/>
+		  <unit id="hu.blackbelt.judo.meta.liquibase.feature.feature.group" version="1.0.0.develop_00048"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-expression/1.0.0.develop_00273"/>
-		  <unit id="hu.blackbelt.judo.meta.expression.feature.feature.group" version="1.0.0.develop_00273"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-expression/1.0.0.develop_00306"/>
+		  <unit id="hu.blackbelt.judo.meta.expression.feature.feature.group" version="1.0.0.develop_00306"/>
 	  </location>
  
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-openapi/1.0.0.develop_00101"/>
-		  <unit id="hu.blackbelt.judo.meta.openapi.feature.feature.group" version="1.0.0.develop_00101"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-meta-openapi/1.0.0.develop_00118"/>
+		  <unit id="hu.blackbelt.judo.meta.openapi.feature.feature.group" version="1.0.0.develop_00118"/>
 	  </location>
 
   </locations>
