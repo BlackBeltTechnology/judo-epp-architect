@@ -358,7 +358,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.edit.source" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.discovery.feature" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.rcp.feature" installMode="root"/>
-      <feature id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature" installMode="root"/>
       <feature id="org.eclipse.emf.codegen.source" installMode="root"/>
       <feature id="org.eclipse.xtext.ui" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.ide.ui.acceleo.source" installMode="root"/>
@@ -407,6 +406,12 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.sirius.samples.properties.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecoretools.design" installMode="root"/>
       <feature id="org.eclipse.emf.ecoretools.sdk" installMode="root"/>
+      <feature id="org.eclipse.jgit" installMode="root"/>
+      <feature id="org.eclipse.jgit.http.apache" installMode="root"/>
+      <feature id="org.eclipse.jgit.lfs" installMode="root"/>
+      <feature id="org.eclipse.jgit.ssh.apache" installMode="root"/>
+      <feature id="org.eclipse.egit" installMode="root"/>
+      <feature id="org.eclipse.egit.source" installMode="root"/>
    </features>
 
    <configurations>
