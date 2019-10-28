@@ -4,7 +4,7 @@
   <locations>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <!--repository location="file:/Project/judo-ng-macbook/eclipse/judo-epp-common/common-site/target/repository/"/-->
-		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-epp-common/4.12.0.develop_00011"/>
+		  <repository location="https://nexus.blackbelt.cloud/repository/p2-judo/judo-epp-common/4.12.0.20191028_081630_a32c12c_develop"/>
 		  <unit id="de.jcup.asciidoctor.converter.feature.group" version="1.0.3"/>
 		  <unit id="de.jcup.asciidoctoreditor.feature.group" version="2.0.3"/>
 		  <unit id="org.eclipse.acceleo.query.feature.group" version="6.0.8.201902261618"/>
