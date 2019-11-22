@@ -48,9 +48,20 @@
         
         <project-shortname>judo-epp-architect</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
-        
-        <judo-runtime-eclipse-version>1.2.0.develop_00011</judo-runtime-eclipse-version>
-        <judo-meta-esm-version>1.0.0.develop_00068</judo-meta-esm-version>
+
+        <epsilon-runtime-eclipse-version>1.2.0.20191105_183445_4b0b2da_develop</epsilon-runtime-eclipse-version>
+        <emf-genmodel-generator-version>1.0.0.20191105_182930_676cf43_develop</emf-genmodel-generator-version>
+        <judo-genmodel-generator-version>1.0.0.20191105_183255_7673428_develop</judo-genmodel-generator-version>
+
+        <judo-meta-asm-version>1.0.0.20191029_155725_69ab023_develop</judo-meta-asm-version>
+        <judo-meta-esm-version>1.1.0.20191025_201354_0da09c6_develop</judo-meta-esm-version>
+        <judo-meta-expression-version>1.0.0.20191029_152727_8a176e4_develop</judo-meta-expression-version>
+        <judo-meta-jql-version>1.0.0.20191016_092449_edf1d62_develop</judo-meta-jql-version>
+        <judo-meta-liquibase-version>1.0.0.20191016_092051_292c815_develop</judo-meta-liquibase-version>
+        <judo-meta-measure-version>1.0.0.20191017_065900_9a9a2cc_develop</judo-meta-measure-version>
+        <judo-meta-openapi-version>1.0.0.20191017_070736_46e2d6a_develop</judo-meta-openapi-version>
+        <judo-meta-psm-version>1.0.0.20191028_094457_28769af_develop</judo-meta-psm-version>
+        <judo-meta-rdbms-version>1.0.0.20191106_101147_6aa5f09_develop</judo-meta-rdbms-version>
     </properties>
     <prerequisites>
         <maven>3.5.0</maven>
