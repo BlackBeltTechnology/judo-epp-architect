@@ -68,7 +68,7 @@
 
                                 <!-- ESM Model -->
                                 <replacement>
-                                    <token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+                                    <token>(hu.blackbelt.judo.meta.esm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
                                     <value>$1${judo-meta-esm-version}"/&gt;</value>
                                 </replacement>
 								<!-- asm Model -->
@@ -78,37 +78,37 @@
 								</replacement>
 								<!-- psm Model -->
 								<replacement>
-									<token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;</token>
+									<token>(hu.blackbelt.judo.meta.psm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;</token>
 									<value>$1${judo-meta-psm-version}"/&gt;</value>
 								</replacement>
 								<!-- expression Model -->
 								<replacement>
-									<token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;</token>
+									<token>(hu.blackbelt.judo.meta.expression.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;</token>
 									<value>$1${judo-meta-expression-version}"/&gt;</value>
 								</replacement>
 								<!-- jql Model -->
 								<replacement>
-									<token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+									<token>(hu.blackbelt.judo.meta.jql.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
 									<value>$1${judo-meta-jql-version}"/&gt;</value>
 								</replacement>
 								<!-- rdbms Model -->
 								<replacement>
-									<token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+									<token>(hu.blackbelt.judo.meta.rdbms.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
 									<value>$1${judo-meta-rdbms-version}"/&gt;</value>
 								</replacement>
 								<!-- measure Model -->
 								<replacement>
-									<token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+									<token>(hu.blackbelt.judo.meta.measure.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
 									<value>$1${judo-meta-measure-version}"/&gt;</value>
 								</replacement>
 								<!-- openapi Model -->
 								<replacement>
-									<token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+									<token>(hu.blackbelt.judo.meta.openapi.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
 									<value>$1${judo-meta-openapi-version}"/&gt;</value>
 								</replacement>
 								<!-- liquibase Model -->
 								<replacement>
-									<token>(hu.blackbelt.judo.meta.asm.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+									<token>(hu.blackbelt.judo.meta.liquibase.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
 									<value>$1${judo-meta-liquibase-version}"/&gt;</value>
 								</replacement>
 
