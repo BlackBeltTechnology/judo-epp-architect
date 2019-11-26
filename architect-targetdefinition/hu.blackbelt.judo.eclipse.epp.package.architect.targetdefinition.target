@@ -226,16 +226,16 @@
 
 
       <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-      	  <repository location="https://nexus.judo.technology/repository/p2/judo-tatami/1.0.0.20191119_162744_208b160_feature_JNG_639_Aggregate_p2_repository_in_Tatami"/>
-		  <unit id="hu.blackbelt.judo.meta.asm.feature.feature.group" version="1.0.0.20191029_155725_69ab023_develop"/>
-		  <unit id="hu.blackbelt.judo.meta.esm.feature.feature.group" version="1.1.0.20191025_201354_0da09c6_develop"/>
-		  <unit id="hu.blackbelt.judo.meta.expression.feature.feature.group" version="1.0.0.20191029_152727_8a176e4_develop"/>
-		  <unit id="hu.blackbelt.judo.meta.jql.feature.feature.group" version="1.0.0.20191016_092449_edf1d62_develop"/>
+      	  <repository location="https://nexus.judo.technology/repository/p2/judo-tatami/1.0.0.20191126_155021_8ee5fe1_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.asm.feature.feature.group" version="1.0.0.20191111_144525_493cf21_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.esm.feature.feature.group" version="1.1.0.20191118_165027_2170ebe_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.expression.feature.feature.group" version="1.0.0.20191119_181630_6c88b5e_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.jql.feature.feature.group" version="1.0.0.20191112_164935_2d7c4d3_develop"/>
 		  <unit id="hu.blackbelt.judo.meta.liquibase.feature.feature.group" version="1.0.0.20191016_092051_292c815_develop"/>
-		  <unit id="hu.blackbelt.judo.meta.measure.feature.feature.group" version="1.0.0.20191017_065900_9a9a2cc_develop"/>
-		  <unit id="hu.blackbelt.judo.meta.openapi.feature.feature.group" version="1.0.0.20191017_070736_46e2d6a_develop"/>
-		  <unit id="hu.blackbelt.judo.meta.psm.feature.feature.group" version="1.0.0.20191028_094457_28769af_develop"/>
-		  <unit id="hu.blackbelt.judo.meta.rdbms.feature.feature.group" version="1.0.0.20191106_101147_6aa5f09_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.measure.feature.feature.group" version="1.0.0.20191112_163601_632e4f6_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.openapi.feature.feature.group" version="1.0.0.20191112_162616_9c652f9_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.psm.feature.feature.group" version="1.0.0.20191118_163810_7b48b45_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.rdbms.feature.feature.group" version="1.0.0.20191112_161721_bcd0c66_develop"/>
 	  </location>
 
   </locations>
