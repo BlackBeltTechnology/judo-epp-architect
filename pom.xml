@@ -1,7 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<?xml version='1.0' encoding='UTF-8'?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     
     <name>Judo Eclipse Packaging Project (EPP) architect parent</name>
@@ -50,7 +48,7 @@
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
         
         <judo-runtime-eclipse-version>1.2.0.develop_00011</judo-runtime-eclipse-version>
-        <judo-meta-esm-version>1.0.0.develop_00067</judo-meta-esm-version>
+        <judo-meta-esm-version>1.0.0.develop_00068</judo-meta-esm-version>
     </properties>
     <prerequisites>
         <maven>3.5.0</maven>
@@ -277,7 +275,7 @@
                                         </goals>
                                     </pluginExecutionFilter>
                                     <action>
-                                        <ignore></ignore>
+                                        <ignore />
                                     </action>
                                 </pluginExecution>
                             </pluginExecutions>
@@ -351,15 +349,15 @@
         </profile>
         
         <profile>
-            <id>release-blackbelt</id>
+            <id>release-judong</id>
             <distributionManagement>
                 <snapshotRepository>
-                    <id>blackbelt-nexus-distribution</id>
-                    <url>https://nexus.blackbelt.cloud/repository/maven-judo-release/</url>
+                    <id>judong-nexus-distribution</id>
+                    <url>${env.JUDONG_MAVEN_UPSTREAM_SNAPSHOT}</url>
                 </snapshotRepository>
                 <repository>
-                    <id>blackbelt-nexus-distribution</id>
-                    <url>https://nexus.blackbelt.cloud/repository/maven-judo-release/</url>
+                    <id>judong-nexus-distribution</id>
+                    <url>${env.JUDONG_MAVEN_UPSTREAM_RELEASE}</url>
                 </repository>
             </distributionManagement>
         </profile>
@@ -420,12 +418,18 @@
                                 **Branch:** ${env.WERCKER_GIT_BRANCH}
                                 **Maven repository:** https://nexus.blackbelt.cloud/#browse/browse:maven-judo-release:hu%2Fblackbelt%2Feclipse%2F${project-shortname}
                                 **Wercker:** https://app.wercker.com/${project-repositoryId}/runs/build/${env.WERCKER_RUN_ID}
+                                **P2:** https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/
+                                **Download:**
+                                ***MacOS***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-macosx.cocoa.x86_64.tar.gz
+                                ***Linux***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-linux.gtk.x86_64.tar.gz
+                                ***Windows***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-win32.win32.x86_64.zip
                             </description>
                             <releaseName>${project.version}</releaseName>
                             <prerelease>true</prerelease>
                             <tag>${project.version}</tag>
                             <deleteRelease>true</deleteRelease>
                             <commitish>${env.WERCKER_GIT_COMMIT}</commitish>
+                            <!--
                             <fileSets>
                                 <fileSet>
                                     <directory>${basedir}/architect-product/target/products</directory>
@@ -435,7 +439,8 @@
                                     </includes>
                                 </fileSet>
                             </fileSets>
-                        </configuration>
+                            -->
+                         </configuration>
                         <executions>
                             <execution>
                                 <id>release-to-github</id>
@@ -451,7 +456,7 @@
         </profile>
         
         <profile>
-            <id>release-p2-blackbelt</id>
+            <id>release-p2-judong</id>
             <build>
                 <plugins>
                     <plugin>
@@ -460,16 +465,16 @@
                         <version>2.0.0</version>
                         <executions>
                             <execution>
-                                <id>upload-respoitory</id>
+                                <id>upload-products</id>
                                 <phase>deploy</phase>
                                 <goals>
                                     <goal>upload</goal>
                                 </goals>
                                 <configuration>
-                                    <serverId>blackbelt-nexus-distribution</serverId>
-                                    <fromDir>${basedir}/site/target/repository</fromDir>
-                                    <includes>*/**</includes>
-                                    <url>dav:https://nexus.blackbelt.cloud/repository/p2-judo</url>
+                                    <serverId>judong-nexus-distribution</serverId>
+                                    <fromDir>${basedir}/architect-product/target/products</fromDir>
+                                    <includes>*.tar.gz,*.zip</includes>
+                                    <url>dav:${env.JUDONG_P2_UPSTREAM}</url>
                                     <toDir>${project-shortname}/${project.version}</toDir>
                                 </configuration>
                             </execution>

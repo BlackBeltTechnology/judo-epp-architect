@@ -15,14 +15,14 @@ done
 
 JUDO_ECLIPSE_BIN=`dirname "$PRG"`
 
-#  Pathing lombok to be on absolute path.
-sed -i -e "s/\-javaagent\:lombok\.jar/\-javaagent:$(echo $JUDO_ECLIPSE_BIN | sed -e 's/\\/\\\\/g; s/\//\\\//g; s/&/\\\&/g')\/lombok.jar/g" $JUDO_ECLIPSE_BIN/judo-architect.ini
-
 # absolutize dir
 oldpwd=`pwd`
 cd "${JUDO_ECLIPSE_BIN}"
 JUDO_ECLIPSE_BIN=`pwd`
 cd "${oldpwd}"
+
+#  Pathing lombok to be on absolute path.
+sed -i -e "s/\-javaagent\:lombok\.jar/\-javaagent:$(echo $JUDO_ECLIPSE_BIN | sed -e 's/\\/\\\\/g; s/\//\\\//g; s/&/\\\&/g')\/lombok.jar/g" $JUDO_ECLIPSE_BIN/judo-architect.ini
 
 TMP_DIR=`mktemp --directory`
 DESKTOP_FILE=$TMP_DIR/judo-architect.desktop
@@ -30,7 +30,7 @@ cat << EOF > $DESKTOP_FILE
 [Desktop Entry]
 Version=1.0
 Encoding=UTF-8
-Name=Judo Designer
+Name=Judo Architect
 Keywords=judo, architect, uml, modeler
 Comment=Judo Eclipse EPP Architect
 Type=Application

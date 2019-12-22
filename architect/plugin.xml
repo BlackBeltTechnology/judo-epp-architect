@@ -80,7 +80,7 @@
    </extension>
     <!-- Make sure the 'launch' action sets are available with the modeling perspective, see bug 5180 -->
    <extension point="org.eclipse.ui.perspectiveExtensions">
-	<perspectiveExtension targetID="org.eclipse.sirius.ui.tools.perspective.modeling">
+	<perspectiveExtension targetID="org.eclipse.jdt.ui.JavaPerspective">
 		<actionSet id="org.eclipse.debug.ui.launchActionSet">
 		</actionSet>
 	</perspectiveExtension>

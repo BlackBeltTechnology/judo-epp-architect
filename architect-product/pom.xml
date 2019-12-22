@@ -59,7 +59,7 @@
                           <rootFolders>
                               <macosx>JudoArchitect.app</macosx>
                           </rootFolders>
-                          <archiveFileName>judo-architect{project.version}</archiveFileName>
+                          <archiveFileName>judo-architect_${project.version}</archiveFileName>
                       </product>
                   </products>
               </configuration>
