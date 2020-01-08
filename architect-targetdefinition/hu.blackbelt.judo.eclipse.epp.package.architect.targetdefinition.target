@@ -3,6 +3,11 @@
 <target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1558342632">
   <locations>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+		  <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/8.0.232.20200108_212826_1240b30_develop"/>
+		  <unit id="hu.blackeblt.judo.eclipse.jdk.zulu.feature.feature.group" version="8.0.232.20200108_212826_1240b30_develop"/>
+	  </location>
+
+	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <!--repository location="file:/Project/judo-ng/eclipse/judo-epp-common/common-site/target/repository/"/-->
 		  <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.14.0.20191229_145944_cf8d65a_develop"/>
 		  <unit id="de.jcup.asciidoctor.converter.feature.group" version="1.0.3"/>
@@ -240,7 +245,6 @@
 		  <unit id="hu.blackbelt.judo.meta.psm.feature.feature.group" version="1.0.0.20191227_105210_4ce0798_develop"/>
 		  <unit id="hu.blackbelt.judo.meta.rdbms.feature.feature.group" version="1.0.0.20191227_133951_02b1df4_develop"/>
 	  </location>
-
   </locations>
   <targetJRE path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8"/>
 </target>

@@ -36,6 +36,17 @@
 		                <configuration>
 		                    <file>${project.basedir}/${project.artifactId}.target</file>
 		                    <replacements>
+
+								<!-- JDK -->
+								<replacement>
+									<token>(hu.blackeblt.judo.eclipse.jdk.zulu.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+									<value>$1${judo-eclipse-zulu-jdk-version}"/&gt;</value>
+								</replacement>
+								<replacement>
+									<token>(judo-eclipse-zulu-jdk\/)(.*)(\"\/&gt;)</token>
+									<value>$1${judo-eclipse-zulu-jdk-version}"/&gt;</value>
+								</replacement>
+
 								<!-- EMF Genmodel generator version -->
 								<replacement>
 									<token>(hu.blackbelt.eclipse.emf.genmodel.generator.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
@@ -65,6 +76,7 @@
 									<token>(epsilon-runtime-eclipse\/)(.*)(\"\/&gt;)</token>
 									<value>$1${epsilon-runtime-eclipse-version}"/&gt;</value>
 								</replacement>
+
 
 								<!-- Tatami -->
 								<replacement>
