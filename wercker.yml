@@ -46,10 +46,10 @@ build:
       profiles: ${DEPLOY_PROFILES}
       cache_repo: true
       
-   - script:
-     name: Remove artifacts to avoid store maximum size error
-     code: |-
-         rm -rf ${WERCKER_ROOT}/architect-product/target/
+    - script:
+      name: Remove artifacts to avoid store maximum size error
+      code: |-
+          rm -rf ${WERCKER_ROOT}/architect-product/target/
 
 #  after-steps:
 #    - mbrevda/github-status:
