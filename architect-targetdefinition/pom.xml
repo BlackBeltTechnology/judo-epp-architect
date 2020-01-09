@@ -39,7 +39,7 @@
 
 								<!-- JDK -->
 								<replacement>
-									<token>(hu.blackeblt.judo.eclipse.jdk.zulu.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
+									<token>(hu.blackbelt.judo.eclipse.jdk.zulu.feature.feature.group\"\ version\=\")(.*)(\"\/&gt;)</token>
 									<value>$1${judo-eclipse-zulu-jdk-version}"/&gt;</value>
 								</replacement>
 								<replacement>

@@ -3,8 +3,8 @@
 <target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1558342632">
   <locations>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/8.0.232.20200108_212826_1240b30_develop"/>
-		  <unit id="hu.blackeblt.judo.eclipse.jdk.zulu.feature.feature.group" version="8.0.232.20200108_212826_1240b30_develop"/>
+		  <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/8.0.232.20200109_120240_180e6e4_develop"/>
+		  <unit id="hu.blackbelt.judo.eclipse.jdk.zulu.feature.feature.group" version="8.0.232.20200109_120240_180e6e4_develop"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
