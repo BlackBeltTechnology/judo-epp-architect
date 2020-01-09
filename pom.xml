@@ -54,6 +54,7 @@
         <judo-genmodel-generator-version>1.0.0.20191222_154320_f477d91_develop</judo-genmodel-generator-version>
 
         <judo-tatami-version>1.0.0.20191223_003443_c2b5ba2_develop</judo-tatami-version>
+        <judo-eclipse-zulu-jdk-version>8.0.232.20200109_120240_180e6e4_develop</judo-eclipse-zulu-jdk-version>
     </properties>
     <prerequisites>
         <maven>3.5.0</maven>
@@ -421,13 +422,12 @@
                             <repositoryId>${project-repositoryId}</repositoryId>
                             <description>
                                 **Branch:** ${env.WERCKER_GIT_BRANCH}
-                                **Maven repository:** https://nexus.blackbelt.cloud/#browse/browse:maven-judo-release:hu%2Fblackbelt%2Feclipse%2F${project-shortname}
                                 **Wercker:** https://app.wercker.com/${project-repositoryId}/runs/build/${env.WERCKER_RUN_ID}
-                                **P2:** https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/
+                                **P2:**  ${JUDONG_P2_UPSTREAM}${project-shortname}/${project.version}/
                                 **Download:**
-                                ***MacOS***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-macosx.cocoa.x86_64.tar.gz
-                                ***Linux***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-linux.gtk.x86_64.tar.gz
-                                ***Windows***: https://nexus.blackbelt.cloud/repository/p2-judo/${project-shortname}/${project.version}/judo-architect_${project.version}-win32.win32.x86_64.zip
+                                ***MacOS***: ${JUDONG_P2_UPSTREAM}${project-shortname}/${project.version}/judo-architect_${project.version}-macosx.cocoa.x86_64.tar.gz
+                                ***Linux***: ${JUDONG_P2_UPSTREAM}${project-shortname}/${project.version}/judo-architect_${project.version}-linux.gtk.x86_64.tar.gz
+                                ***Windows***: ${JUDONG_P2_UPSTREAM}${project-shortname}/${project.version}/judo-architect_${project.version}-win32.win32.x86_64.zip
                             </description>
                             <releaseName>${project.version}</releaseName>
                             <prerelease>true</prerelease>

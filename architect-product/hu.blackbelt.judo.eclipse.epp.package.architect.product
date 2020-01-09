@@ -200,6 +200,7 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
    </plugins>
 
    <features>
+      <feature id="hu.blackbelt.judo.eclipse.jdk.zulu.feature" installMode="root"/>
       <feature id="hu.blackbelt.judo.eclipse.epp.package.architect.feature" installMode="root"/>
       <feature id="org.eclipse.help" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.ide.ui.aql" installMode="root"/>
