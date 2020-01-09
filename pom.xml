@@ -54,7 +54,7 @@
         <judo-genmodel-generator-version>1.0.0.20191222_154320_f477d91_develop</judo-genmodel-generator-version>
 
         <judo-tatami-version>1.0.0.20191223_003443_c2b5ba2_develop</judo-tatami-version>
-        <judo-eclipse-zulu-jdk-version>8.0.232.20200108_212826_1240b30_develop</judo-eclipse-zulu-jdk-version>
+        <judo-eclipse-zulu-jdk-version>8.0.232.20200109_004232_59d80a6_develop</judo-eclipse-zulu-jdk-version>
     </properties>
     <prerequisites>
         <maven>3.5.0</maven>
