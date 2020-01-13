@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='UTF-8'?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     
@@ -46,13 +47,13 @@
         <project-shortname>judo-epp-architect</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
-        <judo-eclipse-zulu-jdk-version>8.0.232.20200109_120240_180e6e4_develop</judo-eclipse-zulu-jdk-version>
+        <judo-eclipse-zulu-jdk-version>8.0.232.20200113_150333_e63bb6b_develop</judo-eclipse-zulu-jdk-version>
         <judo-epp-common-version>4.14.0.20200112_194337_2182356_develop</judo-epp-common-version>
 
         <epsilon-runtime-eclipse-version>1.2.0.20200112_022936_df2f83b_develop</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.0.0.20191222_154354_a61f75c_develop</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.0.0.20191227_185540_12197c7_develop</judo-genmodel-generator-version>
-        <judo-tatami-version>1.0.0.20200112_230649_3d589c9_develop</judo-tatami-version>
+        <judo-tatami-version>1.0.0.20200113_150528_1b4d90c_develop</judo-tatami-version>
     </properties>
     <prerequisites>
         <maven>3.5.0</maven>
