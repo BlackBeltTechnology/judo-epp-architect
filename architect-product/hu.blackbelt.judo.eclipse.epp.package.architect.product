@@ -57,7 +57,7 @@ openFile
       <linux icon="icons/judo-icon256.xpm"/>
       <macosx icon="icons/judo-icon256.icns"/>
       <win useIco="true">
-         <ico path="launch/judo-icon.ico"/>
+         <ico path="icons/judo-icon.ico"/>
          <bmp/>
       </win>
    </launcher>
@@ -206,7 +206,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.sirius.specifier.ide.ui.aql" installMode="root"/>
       <feature id="org.eclipse.epsilon.core.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ide.ui" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.openapi.feature" installMode="root"/>
       <feature id="org.eclipse.emf.databinding.source" installMode="root"/>
       <feature id="org.eclipse.help.source" installMode="root"/>
       <feature id="org.eclipse.ecf.core.ssl.feature" installMode="root"/>
@@ -241,9 +240,7 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.mapping" installMode="root"/>
       <feature id="org.eclipse.emf.mwe.ui.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.ecore" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.liquibase.feature" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.user.ui" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.asm.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mwe.sdk" installMode="root"/>
       <feature id="org.eclipse.mat.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mapping.ecore.editor" installMode="root"/>
@@ -258,7 +255,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.equinox.p2.core.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mwe2.runtime.sdk" installMode="root"/>
       <feature id="org.eclipse.ecf.filetransfer.ssl.feature" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.expression.feature" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.spreadsheets.excel.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.userstorage" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.graphml.feature" installMode="root"/>
@@ -266,7 +262,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.edit" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ocl.source" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.editor.source" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.rdbms.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.samples.properties.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.databinding.edit" installMode="root"/>
       <feature id="org.eclipse.jdt.source" installMode="root"/>
@@ -281,7 +276,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.license" installMode="root"/>
       <feature id="org.eclipse.acceleo.ui.interpreter" installMode="root"/>
       <feature id="org.eclipse.sirius.properties.feature.source" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.measure.feature" installMode="root"/>
       <feature id="org.eclipse.emf.common.ui" installMode="root"/>
       <feature id="org.eclipse.emf.converter.source" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.acceleo" installMode="root"/>
@@ -375,14 +369,12 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.epsilon.core.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.xtext.xtext.ui" installMode="root"/>
       <feature id="org.eclipse.emf.edit.ui.source" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.jql.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.doc.feature" installMode="root"/>
       <feature id="org.eclipse.acceleo.query.source" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.spreadsheets.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.samples.source" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.ide.ui.acceleo" installMode="root"/>
       <feature id="org.eclipse.epsilon.ewl.emf.feature" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.psm.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mwe2.launcher" installMode="root"/>
       <feature id="org.eclipse.epsilon.emf.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime" installMode="root"/>
@@ -397,8 +389,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.equinox.p2.extras.feature" installMode="root"/>
       <feature id="hu.blackbelt.eclipse.emf.genmodel.generator.feature" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.extras.feature.source" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.esm.designer.feature" installMode="root"/>
-      <feature id="hu.blackbelt.judo.meta.esm.feature" installMode="root"/>
       <feature id="org.eclipse.emf.codegen.ecore.ui" installMode="root"/>
       <feature id="org.eclipse.ecf.filetransfer.httpclient45.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.editor" installMode="root"/>
