@@ -22,6 +22,7 @@ org.eclipse.pde.build.append.startlevels=false
 
 
 instructions.install = \
+    chmod(targetDir:${installFolder},targetFile:fix-lombok.sh,permissions:755); \
     chmod(targetDir:${installFolder},targetFile:add-menuitem.sh,permissions:755); \
     chmod(targetDir:${installFolder},targetFile:remove-menuitem.sh,permissions:755);
     

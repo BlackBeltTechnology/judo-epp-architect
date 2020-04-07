@@ -324,7 +324,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.xtext.examples" installMode="root"/>
       <feature id="org.eclipse.ecf.filetransfer.feature.source" installMode="root"/>
       <feature id="org.eclipse.mat.chart.feature" installMode="root"/>
-      <feature id="de.jcup.asciidoctor.converter" installMode="root"/>
       <feature id="org.eclipse.platform" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.spreadsheets.feature" installMode="root"/>
       <feature id="org.eclipse.emf.examples" installMode="root"/>
