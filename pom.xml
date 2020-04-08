@@ -464,7 +464,7 @@
                                 <configuration>
                                     <serverId>judong-nexus-distribution</serverId>
                                     <fromDir>${basedir}/architect-product/target/products</fromDir>
-                                    <includes>*.tar.gz,*.zip</includes>
+                                    <includes>*.tar.gz,*.zip,*.exe,*.deb,*.rpm</includes>
                                     <url>dav:${env.JUDONG_P2_UPSTREAM}</url>
                                     <toDir>${project-shortname}/${project.version}</toDir>
                                 </configuration>
