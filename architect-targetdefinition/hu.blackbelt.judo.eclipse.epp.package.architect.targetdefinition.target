@@ -241,7 +241,6 @@
 		  <unit id="javax.validation.api" version="1.1.0.Final"/>
 		  <unit id="org.apache.commons.lang3" version="3.2.1"/>
 		  <unit id="org.yaml.snakeyaml" version="1.23.0"/>
-		  <unit id="slf4j.api" version="1.7.22"/>
 		  <repository location="https://nexus.judo.technology/repository/p2/p2-swagger/1.0.1"/>
 	  </location>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
