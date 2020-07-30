@@ -8,7 +8,6 @@
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <!--repository location="file:/Project/judo-ng/eclipse/judo-epp-common/common-site/target/repository/"/-->
 		  <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.14.0.20200701_072710_546fcb4_develop"/>
 		  <unit id="de.jcup.asciidoctoreditor.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.acceleo.query.feature.group" version="0.0.0"/>
@@ -230,22 +229,23 @@
 	  </location>
 
   	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <unit id="com.fasterxml.jackson.core.jackson-annotations" version="2.9.10"/>
-		  <unit id="com.fasterxml.jackson.core.jackson-core" version="2.9.10"/>
-		  <unit id="com.fasterxml.jackson.core.jackson-databind" version="2.9.10"/>
-		  <unit id="com.fasterxml.jackson.dataformat.jackson-dataformat-yaml" version="2.9.10"/>
-		  <unit id="com.google.guava" version="27.0.1.android"/>
-		  <unit id="io.swagger.annotations" version="1.5.24"/>
-		  <unit id="io.swagger.core" version="1.5.24"/>
-		  <unit id="io.swagger.models" version="1.5.24"/>
-		  <unit id="javax.validation.api" version="1.1.0.Final"/>
-		  <unit id="org.apache.commons.lang3" version="3.2.1"/>
-		  <unit id="org.yaml.snakeyaml" version="1.23.0"/>
 		  <repository location="https://nexus.judo.technology/repository/p2/p2-swagger/1.0.1"/>
+		  <unit id="com.fasterxml.jackson.core.jackson-annotations" version="0.0.0"/>
+		  <unit id="com.fasterxml.jackson.core.jackson-core" version="0.0.0"/>
+		  <unit id="com.fasterxml.jackson.core.jackson-databind" version="0.0.0"/>
+		  <unit id="com.fasterxml.jackson.dataformat.jackson-dataformat-yaml" version="0.0.0"/>
+		  <unit id="com.google.guava" version="0.0.0"/>
+		  <unit id="io.swagger.annotations" version="0.0.0"/>
+		  <unit id="io.swagger.core" version="0.0.0"/>
+		  <unit id="io.swagger.models" version="0.0.0"/>
+		  <unit id="javax.validation.api" version="0.0.0"/>
+		  <unit id="org.apache.commons.lang3" version="0.0.0"/>
+		  <unit id="org.yaml.snakeyaml" version="0.0.0"/>
 	  </location>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="http://www.genuitec.com/updates/devstyle/ci/"/>
-		  <unit id="com.genuitec.eclipse.theming.feature.feature.group" version="0.0.0"/>
+		  <unit id="com.genuitec.eclipse.theming.core.feature.feature.group" version="1.11.0.202007171537"/>
+		  <unit id="com.genuitec.eclipse.theming.designer.feature.feature.group" version="1.11.0.202007171537"/>
 	  </location>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="https://download.eclipse.org/tools/orbit/downloads/drops/R20200224183213/repository"/>
