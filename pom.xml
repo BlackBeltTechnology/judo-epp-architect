@@ -51,7 +51,7 @@
         <judo-epp-common-version>4.14.0.20200701_072710_546fcb4_develop</judo-epp-common-version>
 
         <epsilon-runtime-eclipse-version>1.2.2</epsilon-runtime-eclipse-version>
-        <emf-genmodel-generator-version>1.0.0</emf-genmodel-generator-version>
+        <emf-genmodel-generator-version>1.0.1</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.0.0</judo-genmodel-generator-version>
     </properties>
     <prerequisites>
