@@ -3,12 +3,12 @@
 <target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1558342632">
   <locations>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/8.0.242"/>
+		  <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/11.0.8"/>
 		  <unit id="hu.blackbelt.judo.eclipse.jdk.zulu.feature.feature.group" version="0.0.0"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.14.0.20200701_072710_546fcb4_develop"/>
+		  <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.17.0.20201017_232051_3c226d6_develop"/>
 		  <unit id="de.jcup.asciidoctoreditor.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.acceleo.query.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.acceleo.query.source.feature.group" version="0.0.0"/>
