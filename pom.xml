@@ -47,8 +47,8 @@
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
         <p2-swagger-version>1.0.1</p2-swagger-version>
-        <judo-eclipse-zulu-jdk-version>8.0.242</judo-eclipse-zulu-jdk-version>
-        <judo-epp-common-version>4.14.0.20200701_072710_546fcb4_develop</judo-epp-common-version>
+        <judo-eclipse-zulu-jdk-version>11.0.8</judo-eclipse-zulu-jdk-version>
+        <judo-epp-common-version>4.17.0.20201017_232051_3c226d6_develop</judo-epp-common-version>
 
         <epsilon-runtime-eclipse-version>1.2.2</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.0.1</emf-genmodel-generator-version>
