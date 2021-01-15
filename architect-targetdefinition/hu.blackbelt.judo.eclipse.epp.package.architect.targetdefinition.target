@@ -242,11 +242,13 @@
 		  <unit id="org.apache.commons.lang3" version="0.0.0"/>
 		  <unit id="org.yaml.snakeyaml" version="0.0.0"/>
 	  </location>
+	  <!--
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="http://www.genuitec.com/updates/devstyle/ci/"/>
 		  <unit id="com.genuitec.eclipse.theming.core.feature.feature.group" version="1.11.0.202007171537"/>
 		  <unit id="com.genuitec.eclipse.theming.designer.feature.feature.group" version="1.11.0.202007171537"/>
 	  </location>
+	  -->
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="https://download.eclipse.org/tools/orbit/downloads/drops/R20200224183213/repository"/>
 		  <unit id="org.apache.commons.lang3" version="3.1.0.v201403281430"/>
