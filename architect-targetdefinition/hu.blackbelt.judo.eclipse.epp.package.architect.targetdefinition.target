@@ -8,7 +8,7 @@
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.17.0.20210115_051252_66cbff0_develop"/>
+		  <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.17.0.20210222_011631_e780f7a_develop"/>
 		  <unit id="de.jcup.asciidoctoreditor.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.acceleo.query.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.acceleo.query.source.feature.group" version="0.0.0"/>
