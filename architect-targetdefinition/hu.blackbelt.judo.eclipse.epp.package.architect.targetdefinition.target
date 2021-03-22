@@ -2,257 +2,281 @@
 <?pde?>
 <target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1558342632">
   <locations>
-	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/11.0.8"/>
-		  <unit id="hu.blackbelt.judo.eclipse.jdk.zulu.feature.feature.group" version="0.0.0"/>
-	  </location>
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/11.0.8"/>
+      <unit id="hu.blackbelt.judo.eclipse.jdk.zulu.feature.feature.group" version="0.0.0"/>
+    </location>
 
-	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.17.0.20210314_232645_2d70e05_develop"/>
-		  <unit id="de.jcup.asciidoctoreditor.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.acceleo.query.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.acceleo.query.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.acceleo.ui.interpreter.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.acceleo.ui.interpreter.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.draw2d.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.e4.rcp.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.e4.rcp.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.core.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.core.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.core.ssl.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.core.ssl.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.filetransfer.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.filetransfer.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.filetransfer.httpclient45.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.filetransfer.httpclient45.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.filetransfer.ssl.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.ecf.filetransfer.ssl.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.eef.ext.widgets.reference.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.eef.ext.widgets.reference.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.eef.sdk.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.eef.sdk.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.ecore.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.ecore.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.ecore.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.ecore.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.codegen.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.common.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.common.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.common.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.common.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.converter.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.converter.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.databinding.edit.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.databinding.edit.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.databinding.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.databinding.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.doc.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.edit.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.edit.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.editor.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.editor.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.xcore.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.xcore.lib.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.xcore.lib.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.xcore.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.xcore.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.xcore.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecore.xcore.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecoretools.design.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.ecoretools.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.edit.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.edit.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.edit.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.edit.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.emfatic.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.examples.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.ecore.editor.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.ecore.editor.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.ecore.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.ecore.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mapping.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe.core.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe.core.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe.doc.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe.ui.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe.ui.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe2.language.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe2.launcher.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe2.launcher.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.mwe2.runtime.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.transaction.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.validation.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.emf.workspace.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.concordance.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.concordance.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.core.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.core.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.graphml.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emf.dt.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.eunit.dt.emf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.evl.emf.validation.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.ewl.emf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.ewl.gmf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.hutn.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.hutn.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.hutn.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.simulink.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.simulink.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.uml.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.uml.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.executable.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.core.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.core.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.discovery.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.extras.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.extras.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.rcp.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.rcp.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.user.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.equinox.p2.user.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.gef.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.gmf.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.gmf.runtime.notation.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.gmf.runtime.thirdparty.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.help.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.help.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.jdt.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.jdt.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.license.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.m2e.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.m2e.logback.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.mat.chart.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.mat.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.pde.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.pde.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.platform.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.platform.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.rcp.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.rcp.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.aql.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.aql.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.doc.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.doc.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.interpreter.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.interpreter.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.properties.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.properties.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.acceleo.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.acceleo.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.aql.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.aql.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.eef.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.eef.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.ui.acceleo.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.ui.acceleo.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.xtext.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ide.xtext.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ocl.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.ocl.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.runtime.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.samples.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.samples.properties.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.samples.properties.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.samples.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.ide.ui.acceleo.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.ide.ui.acceleo.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.ide.ui.aql.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.ide.ui.aql.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.ide.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.ide.ui.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.properties.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.properties.feature.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.sirius.specifier.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.userstorage.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtend.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.docs.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.examples.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.redist.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.runtime.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.sdk.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.xbase.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.xbase.lib.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.xtext.ui.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.xtext.xtext.ui.graph.feature.group" version="0.0.0"/>
-		  <unit id="com.ianbrandt.tools.m2e.mdp.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.egit.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.egit.source.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epp.mpc.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.jgit.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.jgit.http.apache.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.jgit.lfs.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.jgit.ssh.apache.feature.group" version="0.0.0"/>
-		  <unit id="net.mihai-nita.ansicon.feature.group" version="0.0.0"/>
-	  </location>
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.19.0.20210322_021214_af24fa9_develop"/>
+      <unit id="de.jcup.asciidoctoreditor.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.acceleo.query.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.acceleo.query.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.acceleo.ui.interpreter.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.acceleo.ui.interpreter.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.draw2d.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.e4.rcp.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.e4.rcp.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.core.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.core.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.core.ssl.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.core.ssl.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.filetransfer.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.filetransfer.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.filetransfer.httpclient45.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.filetransfer.httpclient45.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.filetransfer.ssl.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.ecf.filetransfer.ssl.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.eef.ext.widgets.reference.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.eef.ext.widgets.reference.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.eef.sdk.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.eef.sdk.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.ecore.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.ecore.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.ecore.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.ecore.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.codegen.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.common.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.common.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.common.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.common.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.converter.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.converter.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.databinding.edit.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.databinding.edit.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.databinding.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.databinding.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.doc.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.edit.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.edit.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.editor.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.editor.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.xcore.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.xcore.lib.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.xcore.lib.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.xcore.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.xcore.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.xcore.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecore.xcore.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecoretools.design.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.ecoretools.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.edit.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.edit.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.edit.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.edit.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.emfatic.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.examples.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.ecore.editor.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.ecore.editor.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.ecore.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.ecore.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mapping.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe.core.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe.core.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe.doc.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe.ui.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe.ui.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe2.language.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe2.launcher.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe2.launcher.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.mwe2.runtime.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.transaction.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.validation.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.emf.workspace.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.executable.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.core.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.core.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.discovery.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.extras.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.extras.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.rcp.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.rcp.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.user.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.equinox.p2.user.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.gef.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.gmf.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.gmf.runtime.notation.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.gmf.runtime.thirdparty.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.help.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.help.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.jdt.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.jdt.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.license.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.m2e.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.m2e.logback.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mat.chart.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mat.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.pde.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.pde.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.platform.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.platform.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.rcp.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.rcp.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.aql.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.aql.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.doc.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.doc.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.interpreter.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.interpreter.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.properties.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.properties.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.acceleo.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.acceleo.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.aql.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.aql.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.eef.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.eef.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.ui.acceleo.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.ui.acceleo.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.xtext.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ide.xtext.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ocl.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.ocl.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.runtime.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.samples.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.samples.properties.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.samples.properties.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.samples.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.ide.ui.acceleo.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.ide.ui.acceleo.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.ide.ui.aql.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.ide.ui.aql.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.ide.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.ide.ui.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.properties.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.properties.feature.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.sirius.specifier.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.userstorage.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtend.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.docs.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.examples.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.redist.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.runtime.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.sdk.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.xbase.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.xbase.lib.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.xtext.ui.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.xtext.xtext.ui.graph.feature.group" version="0.0.0"/>
+      <unit id="com.ianbrandt.tools.m2e.mdp.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.egit.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.egit.source.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epp.mpc.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.jgit.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.jgit.http.apache.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.jgit.lfs.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.jgit.ssh.apache.feature.group" version="0.0.0"/>
+      <unit id="net.mihai-nita.ansicon.feature.group" version="0.0.0"/>
+    </location>
 
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <repository location="https://nexus.judo.technology/repository/p2/emf-genmodel-generator/1.0.1"/>
+      <unit id="hu.blackbelt.eclipse.emf.genmodel.generator.feature.feature.group" version="0.0.0"/>
+    </location>
+    
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <repository location="https://nexus.judo.technology/repository/p2/judo-genmodel-generator/1.0.0"/>
+      <unit id="hu.blackbelt.judo.eclipse.emf.genmodel.generator.feature.feature.group" version="0.0.0"/>
+    </location>
 
-	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/epsilon-runtime-eclipse/1.3.0.20210315_223212_a0c434d_develop"/>
-		  <unit id="hu.blackbelt.epsilon.runtime.feature.feature.group" version="0.0.0"/>
-	  </location>
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <unit id="com.atlassian.commonmark" version="0.15.1.v20200707-1444"/>
+      <unit id="com.atlassian.commonmark-gfm-strikethrough" version="0.15.1.v20200707-1444"/>
+      <unit id="com.atlassian.commonmark-gfm-tables" version="0.15.1.v20200707-1444"/>
+      <unit id="com.atlassian.commonmark-heading-anchor" version="0.15.1.v20200707-1444"/>
+      <unit id="com.atlassian.commonmark-image-attributes" version="0.15.1.v20200707-1444"/>
+      <unit id="com.atlassian.commonmark-ins" version="0.15.1.v20200707-1444"/>
+      <unit id="com.atlassian.commonmark-task-list-items" version="0.15.1.v20200707-1444"/>
+      <unit id="com.atlassian.commonmark-yaml" version="0.15.1.v20200707-1444"/>
+      <unit id="com.github.virtuald.curvesapi" version="1.6.0.v20200807-0931"/>
+      <unit id="com.google.gdata" version="1.47.1.v20200819-2030"/>
+      <unit id="net.bytebuddy.byte-buddy" version="1.7.9.v20180420-1519"/>
+      <unit id="net.bytebuddy.byte-buddy-agent" version="1.7.9.v20180420-1519"/>
+      <unit id="net.sourceforge.plantuml" version="1.2019.0.v20200820-1243"/>
+      <unit id="org.antlr.runtime" version="3.5.2.v20200724-1452"/>
+      <unit id="org.apache.commons.cli" version="1.4.0.v20200417-1444"/>
+      <unit id="org.apache.commons.codec" version="1.14.0.v20200818-1422"/>
+      <unit id="org.apache.commons.collections" version="3.2.2.v201511171945"/>
+      <unit id="org.apache.commons.collections4" version="4.4.0.v20200420-1700"/>
+      <unit id="org.apache.commons.compress" version="1.19.0.v20200106-2343"/>
+      <unit id="org.apache.commons.csv" version="1.8.0.v20200804-1438"/>
+      <unit id="org.apache.commons.lang3" version="3.1.0.v201403281430"/>
+      <unit id="org.apache.commons.logging" version="1.2.0.v20180409-1502"/>
+      <unit id="org.apache.commons.math3" version="3.6.1.v20200817-1830"/>
+      <unit id="org.apache.logging.log4j" version="2.8.2.v20200818-1118"/>
+      <unit id="org.apache.poi" version="4.1.1.v20200604-1524"/>
+      <unit id="org.apache.poi.ooxml" version="4.1.1.v20200820-1148"/>
+      <unit id="org.apache.poi.ooxml.schemas" version="4.1.1.v20200922-2105"/>
+      <unit id="org.apache.santuario.xmlsec" version="2.2.0.v20200818-1422"/>
+      <unit id="org.apache.xmlbeans" version="3.1.0.v20200922-1359"/>
+      <unit id="javax.xml.stream" version="1.0.1.v201004272200"/>
+      <unit id="org.jdom" version="1.1.1.v201101151400"/>
+      <unit id="org.mockito" version="2.23.0.v20200310-1642"/>
+      <unit id="org.objenesis" version="2.6.0.v20180420-1519"/>
+      <unit id="org.yaml.snakeyaml" version="0.0.0"/>
+      <unit id="org.jsoup" version="1.7.2.v201411291515"/>
+      <unit id="org.jsoup.source" version="1.7.2.v201411291515"/>
+      <repository location="http://download.eclipse.org/tools/orbit/downloads/drops/R20201130205003/repository"/>
+    </location>
 
-	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/emf-genmodel-generator/1.0.1"/>
-		  <unit id="hu.blackbelt.eclipse.emf.genmodel.generator.feature.feature.group" version="0.0.0"/>
-	  </location>
-	  
-	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/judo-genmodel-generator/1.0.0"/>
-		  <unit id="hu.blackbelt.judo.eclipse.emf.genmodel.generator.feature.feature.group" version="0.0.0"/>
-	  </location>
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <repository location="https://download.eclipse.org/epsilon/updates/2.2/"/>
+      <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.core.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.csv.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.csv.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.graphml.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.emf.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.eunit.dt.emf.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.evl.emf.validation.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.ewl.emf.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.ewl.gmf.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.flexmi.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.flexmi.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.hutn.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.hutn.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.picto.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.simulink.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.simulink.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.uml.dt.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.uml.feature.feature.group" version="2.2.0.202009032353"/>
+    </location>
 
-  	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://nexus.judo.technology/repository/p2/p2-swagger/1.0.1"/>
-		  <unit id="com.fasterxml.jackson.core.jackson-annotations" version="0.0.0"/>
-		  <unit id="com.fasterxml.jackson.core.jackson-core" version="0.0.0"/>
-		  <unit id="com.fasterxml.jackson.core.jackson-databind" version="0.0.0"/>
-		  <unit id="com.fasterxml.jackson.dataformat.jackson-dataformat-yaml" version="0.0.0"/>
-		  <unit id="com.google.guava" version="0.0.0"/>
-		  <unit id="io.swagger.annotations" version="0.0.0"/>
-		  <unit id="io.swagger.core" version="0.0.0"/>
-		  <unit id="io.swagger.models" version="0.0.0"/>
-		  <unit id="javax.validation.api" version="0.0.0"/>
-		  <unit id="org.apache.commons.lang3" version="0.0.0"/>
-		  <unit id="org.yaml.snakeyaml" version="0.0.0"/>
-	  </location>
-	  <!--
-	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="http://www.genuitec.com/updates/devstyle/ci/"/>
-		  <unit id="com.genuitec.eclipse.theming.core.feature.feature.group" version="1.11.0.202007171537"/>
-		  <unit id="com.genuitec.eclipse.theming.designer.feature.feature.group" version="1.11.0.202007171537"/>
-	  </location>
-	  -->
-	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="https://download.eclipse.org/tools/orbit/downloads/drops/R20200224183213/repository"/>
-		  <unit id="org.apache.commons.lang3" version="3.1.0.v201403281430"/>
-	  </location>
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <repository location="https://download.eclipse.org/tools/orbit/downloads/drops/R20200224183213/repository"/>
+      <unit id="org.apache.commons.lang3" version="3.1.0.v201403281430"/>
+    </location>
+
+    <!--
+    <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+      <repository location="http://www.genuitec.com/updates/devstyle/ci/"/>
+      <unit id="com.genuitec.eclipse.theming.core.feature.feature.group" version="1.11.0.202007171537"/>
+      <unit id="com.genuitec.eclipse.theming.designer.feature.feature.group" version="1.11.0.202007171537"/>
+    </location>
+    -->
   </locations>
-  <targetJRE path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8"/>
+  <targetJRE path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-11"/>
 </target>

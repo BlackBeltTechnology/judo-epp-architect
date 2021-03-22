@@ -223,13 +223,11 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.mwe.core.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.doc.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.xcore.lib" installMode="root"/>
-      <feature id="org.eclipse.epsilon.concordance.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.source" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.source" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.xcore.sdk" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.core.feature.source" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.ide.ui.source" installMode="root"/>
-      <feature id="org.eclipse.epsilon.emf.dt.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.acceleo.ui.interpreter.source" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.aql.source" installMode="root"/>
       <feature id="org.eclipse.platform.source" installMode="root"/>
@@ -244,18 +242,15 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.mwe.sdk" installMode="root"/>
       <feature id="org.eclipse.mat.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mapping.ecore.editor" installMode="root"/>
-      <feature id="hu.blackbelt.epsilon.runtime.feature" installMode="root"/>
       <feature id="org.eclipse.e4.rcp.source" installMode="root"/>
       <feature id="org.eclipse.ecf.filetransfer.httpclient45.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.common.ui.source" installMode="root"/>
       <feature id="org.eclipse.gmf.runtime.thirdparty" installMode="root"/>
-      <feature id="org.eclipse.epsilon.emc.spreadsheets.google.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mwe2.language.sdk" installMode="root"/>
       <feature id="org.eclipse.xtext.xtext.ui.graph" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.core.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mwe2.runtime.sdk" installMode="root"/>
       <feature id="org.eclipse.ecf.filetransfer.ssl.feature" installMode="root"/>
-      <feature id="org.eclipse.epsilon.emc.spreadsheets.excel.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.userstorage" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.graphml.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.acceleo.source" installMode="root"/>
@@ -313,7 +308,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.rcp" installMode="root"/>
       <feature id="org.eclipse.emf.mapping.source" installMode="root"/>
       <feature id="org.eclipse.emf.codegen.ecore.ui.source" installMode="root"/>
-      <feature id="org.eclipse.epsilon.concordance.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.jdt" installMode="root"/>
       <feature id="org.eclipse.emf.common" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.properties.feature" installMode="root"/>
@@ -327,7 +321,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.platform" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.spreadsheets.feature" installMode="root"/>
       <feature id="org.eclipse.emf.examples" installMode="root"/>
-      <feature id="org.eclipse.epsilon.hutn.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.eef.ext.widgets.reference.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.edit" installMode="root"/>
       <feature id="org.eclipse.emf.validation" installMode="root"/>
@@ -365,12 +358,10 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.epsilon.hutn.dt.feature" installMode="root"/>
       <feature id="org.eclipse.pde" installMode="root"/>
       <feature id="org.eclipse.xtext.redist" installMode="root"/>
-      <feature id="org.eclipse.epsilon.core.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.xtext.xtext.ui" installMode="root"/>
       <feature id="org.eclipse.emf.edit.ui.source" installMode="root"/>
       <feature id="org.eclipse.sirius.doc.feature" installMode="root"/>
       <feature id="org.eclipse.acceleo.query.source" installMode="root"/>
-      <feature id="org.eclipse.epsilon.emc.spreadsheets.dependencies.feature" installMode="root"/>
       <feature id="org.eclipse.sirius.samples.source" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.ide.ui.acceleo" installMode="root"/>
       <feature id="org.eclipse.epsilon.ewl.emf.feature" installMode="root"/>
@@ -404,12 +395,23 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.egit" installMode="root"/>
       <feature id="org.eclipse.egit.source" installMode="root"/>
       <feature id="net.mihai-nita.ansicon" installMode="root"/>
+      <feature id="com.ianbrandt.tools.m2e.mdp.feature" installMode="root"/>
+      <feature id="org.eclipse.epsilon.emc.csv.dt.feature" installMode="root"/>
+      <feature id="org.eclipse.epsilon.emc.csv.feature" installMode="root"/>
+      <feature id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature" installMode="root"/>
+      <feature id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature" installMode="root"/>
+      <feature id="org.eclipse.epsilon.flexmi.dt.feature" installMode="root"/>
+      <feature id="org.eclipse.epsilon.flexmi.feature" installMode="root"/>
+      <feature id="org.eclipse.epsilon.picto.feature" installMode="root"/>
+      <feature id="org.eclipse.m2e.sse.ui.feature" installMode="root"/>
+      <feature id="org.eclipse.epp.mpc" installMode="root"/>
       <!--
       <feature id="com.genuitec.eclipse.base.feature" installMode="root"/>
       <feature id="com.genuitec.eclipse.common.explorer.jdt.feature" installMode="root"/>
       <feature id="com.genuitec.eclipse.theming.core.feature" installMode="root"/>
       <feature id="com.genuitec.eclipse.theming.designer.feature" installMode="root"/>
       -->
+
    </features>
 
    <configurations>
