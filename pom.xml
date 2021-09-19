@@ -50,7 +50,7 @@
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
         <judo-eclipse-zulu-jdk-version>11.0.8</judo-eclipse-zulu-jdk-version>
-        <judo-epp-common-version>4.19.0.20210706_170220_0c21c18_develop</judo-epp-common-version>
+        <judo-epp-common-version>4.19.0.20210919_064042_381bc4a_develop</judo-epp-common-version>
 
         <emf-genmodel-generator-version>1.0.1</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.0.0</judo-genmodel-generator-version>
