@@ -108,7 +108,7 @@ jobs:
           ./mvnw -B -Dstyle.color=always \
           -Dtycho.mode=maven  \
           -P update-target-versions \
-          -f ./designer-targetdefinition/pom.xml \
+          -f ./architect-targetdefinition/pom.xml \
           validate
 
 #      - name: Update category
@@ -116,7 +116,7 @@ jobs:
 #          ./mvnw -B -Dstyle.color=always \
 #          -Dtycho.mode=maven \
 #          -P update-category-versions \
-#          -f ./designer-site/pom.xml \
+#          -f ./architect-site/pom.xml \
 #          validate
 
       - name: Set tycho version
