@@ -295,6 +295,63 @@
                                         <ignore />
                                     </action>
                                 </pluginExecution>
+                                <pluginExecution>
+                                	<pluginExecutionFilter>
+                                		<groupId>
+                                			org.codehaus.mojo
+                                		</groupId>
+                                		<artifactId>
+                                			flatten-maven-plugin
+                                		</artifactId>
+                                		<versionRange>
+                                			[1.1.0,)
+                                		</versionRange>
+                                		<goals>
+                                			<goal>flatten</goal>
+                                		</goals>
+                                	</pluginExecutionFilter>
+                                	<action>
+                                		<ignore></ignore>
+                                	</action>
+                                </pluginExecution>
+                                <pluginExecution>
+                                	<pluginExecutionFilter>
+                                		<groupId>
+                                			org.eclipse.tycho
+                                		</groupId>
+                                		<artifactId>
+                                			target-platform-configuration
+                                		</artifactId>
+                                		<versionRange>
+                                			[2.5.0,)
+                                		</versionRange>
+                                		<goals>
+                                			<goal>target-platform</goal>
+                                		</goals>
+                                	</pluginExecutionFilter>
+                                	<action>
+                                		<ignore></ignore>
+                                	</action>
+                                </pluginExecution>
+	  							<pluginExecution>
+	  								<pluginExecutionFilter>
+	  									<groupId>
+	  										org.eclipse.tycho
+	  									</groupId>
+	  									<artifactId>
+	  										target-platform-configuration
+	  									</artifactId>
+	  									<versionRange>
+	  										[2.5.0,)
+	  									</versionRange>
+	  									<goals>
+	  										<goal>target-platform</goal>
+	  									</goals>
+	  								</pluginExecutionFilter>
+	  								<action>
+	  									<ignore></ignore>
+	  								</action>
+	  							</pluginExecution>
                             </pluginExecutions>
                         </lifecycleMappingMetadata>
                     </configuration>
@@ -468,6 +525,11 @@
                                       <ws>cocoa</ws>
                                       <arch>x86_64</arch>
                                   </environment>
+                                  <environment>
+                                      <os>macosx</os>
+                                      <ws>cocoa</ws>
+                                      <arch>aarch64</arch>
+                                  </environment>
                               </environments>
                           </configuration>
                       </plugin>
@@ -495,6 +557,11 @@
                                       <os>linux</os>
                                       <ws>gtk</ws>
                                       <arch>x86_64</arch>
+                                  </environment>
+                                  <environment>
+                                      <os>linux</os>
+                                      <ws>gtk</ws>
+                                      <arch>aarch64</arch>
                                   </environment>
                               </environments>
                           </configuration>
@@ -554,6 +621,11 @@
                                       <arch>x86_64</arch>
                                   </environment>
                                   <environment>
+                                      <os>linux</os>
+                                      <ws>gtk</ws>
+                                      <arch>aarch64</arch>
+                                  </environment>
+                                  <environment>
                                       <os>win32</os>
                                       <ws>win32</ws>
                                       <arch>x86_64</arch>
@@ -562,6 +634,11 @@
                                       <os>macosx</os>
                                       <ws>cocoa</ws>
                                       <arch>x86_64</arch>
+                                  </environment>
+                                  <environment>
+                                      <os>macosx</os>
+                                      <ws>cocoa</ws>
+                                      <arch>aarch64</arch>
                                   </environment>
                               </environments>
                           </configuration>

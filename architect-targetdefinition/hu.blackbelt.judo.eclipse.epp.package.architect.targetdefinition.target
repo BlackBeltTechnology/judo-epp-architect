@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <?pde?>
-<target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1558342632">
+<target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1558342633">
   <locations>
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-      <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/11.0.13.20211022_193812_df7ccf91_develop"/>
+      <repository location="file:/Project/judo-ng/eclipse/judo-eclipse-zulu-jdk/updatesite/target/repository/"/>
       <unit id="hu.blackbelt.judo.eclipse.jdk.zulu.feature.feature.group" version="0.0.0"/>
     </location>
 
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-      <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.19.0.20211022_122608_10e6ef76_develop"/>
+      <repository location="file:/Project/judo-ng/eclipse/judo-epp-common/common-site/target/repository/"/>
       <unit id="de.jcup.asciidoctoreditor.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.acceleo.query.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.acceleo.query.source.feature.group" version="0.0.0"/>
@@ -70,7 +70,6 @@
       <unit id="org.eclipse.emf.edit.ui.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.emf.edit.ui.source.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.emf.emfatic.feature.group" version="0.0.0"/>
-      <unit id="org.eclipse.emf.examples.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.emf.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.emf.mapping.ecore.editor.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.emf.mapping.ecore.editor.source.feature.group" version="0.0.0"/>
@@ -196,6 +195,7 @@
       <unit id="hu.blackbelt.judo.eclipse.emf.genmodel.generator.feature.feature.group" version="0.0.0"/>
     </location>
 
+<!--
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
       <unit id="com.atlassian.commonmark" version="0.15.1.v20200707-1444"/>
       <unit id="com.atlassian.commonmark-gfm-strikethrough" version="0.15.1.v20200707-1444"/>
@@ -235,35 +235,86 @@
       <unit id="org.jsoup.source" version="1.7.2.v201411291515"/>
       <repository location="http://download.eclipse.org/tools/orbit/downloads/drops/R20201130205003/repository"/>
     </location>
+-->
 
+<!--
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
       <repository location="https://download.eclipse.org/epsilon/updates/2.2/"/>
-      <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.core.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.csv.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.csv.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.graphml.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.emf.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.eunit.dt.emf.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.evl.emf.validation.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.ewl.emf.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.ewl.gmf.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.flexmi.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.flexmi.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.hutn.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.hutn.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.picto.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.simulink.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.simulink.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.uml.dt.feature.feature.group" version="2.2.0.202009032353"/>
-      <unit id="org.eclipse.epsilon.uml.feature.feature.group" version="2.2.0.202009032353"/>
+      <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.core.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.csv.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.csv.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.graphml.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.eunit.dt.emf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.evl.emf.validation.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.ewl.emf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.ewl.gmf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.flexmi.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.flexmi.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.hutn.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.hutn.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.picto.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.simulink.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.simulink.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.uml.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.uml.feature.feature.group" version="0.0.0"/>
     </location>
+-->
+
+  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+    <repository location="https://nexus.judo.technology/repository/p2/epsilon-runtime-eclipse/1.4.0.20211025_235843_5805ea16_develop"/>
+    <unit id="hu.blackbelt.epsilon.runtime.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.core.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.emc.graphml.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.emf.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.eunit.dt.emf.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.evl.emf.validation.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.ewl.emf.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.ewl.gmf.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.simulink.dt.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.simulink.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.uml.dt.feature.feature.group" version="0.0.0"/>
+    <unit id="org.eclipse.epsilon.uml.feature.feature.group" version="0.0.0"/>
+
+      <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.core.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.csv.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.csv.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.graphml.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.emf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.eunit.dt.emf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.evl.emf.validation.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.ewl.emf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.ewl.gmf.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.flexmi.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.flexmi.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.hutn.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.hutn.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.picto.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.simulink.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.simulink.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.uml.dt.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.epsilon.uml.feature.feature.group" version="0.0.0"/>
+
+  </location>
 
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
       <repository location="https://download.eclipse.org/tools/orbit/downloads/drops/R20200224183213/repository"/>
