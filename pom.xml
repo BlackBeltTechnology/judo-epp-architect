@@ -51,11 +51,11 @@
         <project-shortname>judo-epp-architect</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
-        <judo-eclipse-zulu-jdk-version>11.0.13.20211022_193812_df7ccf91_develop</judo-eclipse-zulu-jdk-version>
-        <judo-epp-common-version>4.19.0.20211022_122608_10e6ef76_develop</judo-epp-common-version>
-
-        <emf-genmodel-generator-version>1.0.2.20211021_110357_261394e2_develop</emf-genmodel-generator-version>
-        <judo-genmodel-generator-version>1.0.1.20211024_233306_21dd275f_develop</judo-genmodel-generator-version>
+        <judo-eclipse-zulu-jdk-version>11.0.14.20220204_202811_bba1275c_develop</judo-eclipse-zulu-jdk-version>
+        <judo-epp-common-version>4.22.0.20220204_230123_41dcda45_feature_JNG_3516_UpdateEclipse</judo-epp-common-version>
+        <epsilon-runtime-eclipse-version>1.4.0.20211025_235843_5805ea16_develop</epsilon-runtime-eclipse-version>
+        <emf-genmodel-generator-version>1.0.2.20220206_143501_85483b33_feature_JNG_3516_UpdateEclipse</emf-genmodel-generator-version>
+        <judo-genmodel-generator-version>1.0.1.20220206_145011_74bc3442_feature_JNG_3516_UpdateEclipse</judo-genmodel-generator-version>
 
     </properties>
     <prerequisites>
@@ -333,25 +333,6 @@
                                 		<ignore></ignore>
                                 	</action>
                                 </pluginExecution>
-	  							<pluginExecution>
-	  								<pluginExecutionFilter>
-	  									<groupId>
-	  										org.eclipse.tycho
-	  									</groupId>
-	  									<artifactId>
-	  										target-platform-configuration
-	  									</artifactId>
-	  									<versionRange>
-	  										[2.5.0,)
-	  									</versionRange>
-	  									<goals>
-	  										<goal>target-platform</goal>
-	  									</goals>
-	  								</pluginExecutionFilter>
-	  								<action>
-	  									<ignore></ignore>
-	  								</action>
-	  							</pluginExecution>
                             </pluginExecutions>
                         </lifecycleMappingMetadata>
                     </configuration>
@@ -506,10 +487,41 @@
 		</profile>
 
         <profile>
-          <id>mac</id>
+          <id>mac-aarch64</id>
           <activation>
             <os>
               <family>mac</family>
+              <arch>aarch64</arch>
+            </os>
+          </activation>
+          <build>
+              <pluginManagement>
+                  <plugins>
+                      <plugin>
+                          <groupId>org.eclipse.tycho</groupId>
+                          <artifactId>target-platform-configuration</artifactId>
+                          <configuration>
+                               <environments>
+                                  <environment>
+                                      <os>macosx</os>
+                                      <ws>cocoa</ws>
+                                      <arch>aarch64</arch>
+                                  </environment>
+                              </environments>
+                          </configuration>
+                      </plugin>
+
+                  </plugins>
+              </pluginManagement>
+          </build>
+        </profile>
+
+        <profile>
+          <id>mac-x86_64</id>
+          <activation>
+            <os>
+              <family>mac</family>
+              <arch>x86_64</arch>
             </os>
           </activation>
           <build>
@@ -525,24 +537,52 @@
                                       <ws>cocoa</ws>
                                       <arch>x86_64</arch>
                                   </environment>
-                                  <environment>
-                                      <os>macosx</os>
-                                      <ws>cocoa</ws>
-                                      <arch>aarch64</arch>
-                                  </environment>
                               </environments>
                           </configuration>
                       </plugin>
+
                   </plugins>
               </pluginManagement>
           </build>
         </profile>
+
         <profile>
-          <id>unix</id>
+          <id>linux-aarch64</id>
           <activation>
             <os>
               <family>unix</family>
               <name>Linux</name>
+              <arch>aarch64</arch>
+            </os>
+          </activation>
+          <build>
+              <pluginManagement>
+                  <plugins>
+                      <plugin>
+                          <groupId>org.eclipse.tycho</groupId>
+                          <artifactId>target-platform-configuration</artifactId>
+                          <configuration>
+                               <environments>
+                                  <environment>
+                                      <os>linux</os>
+                                      <ws>gtk</ws>
+                                      <arch>aarch64</arch>
+                                  </environment>
+                              </environments>
+                          </configuration>
+                      </plugin>
+                  </plugins>
+              </pluginManagement>
+          </build>
+        </profile>
+
+        <profile>
+          <id>linux-x86_64</id>
+          <activation>
+            <os>
+              <family>unix</family>
+              <name>Linux</name>
+              <arch>x86_64</arch>
             </os>
           </activation>
           <build>
@@ -558,19 +598,15 @@
                                       <ws>gtk</ws>
                                       <arch>x86_64</arch>
                                   </environment>
-                                  <environment>
-                                      <os>linux</os>
-                                      <ws>gtk</ws>
-                                      <arch>aarch64</arch>
-                                  </environment>
                               </environments>
                           </configuration>
                       </plugin>
+
                   </plugins>
               </pluginManagement>
           </build>
-
         </profile>
+
         <profile>
           <id>windows</id>
           <activation>
@@ -600,7 +636,7 @@
         </profile>
 
         <profile>
-          <id>target-co</id>
+          <id>target-ci</id>
           <activation>
             <property>
               <name>env.CI</name>
