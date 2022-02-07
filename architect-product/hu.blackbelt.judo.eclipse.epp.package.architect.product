@@ -320,7 +320,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.mat.chart.feature" installMode="root"/>
       <feature id="org.eclipse.platform" installMode="root"/>
       <feature id="org.eclipse.epsilon.emc.spreadsheets.feature" installMode="root"/>
-      <feature id="org.eclipse.emf.examples" installMode="root"/>
       <feature id="org.eclipse.eef.ext.widgets.reference.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.edit" installMode="root"/>
       <feature id="org.eclipse.emf.validation" installMode="root"/>
@@ -403,7 +402,9 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.epsilon.flexmi.dt.feature" installMode="root"/>
       <feature id="org.eclipse.epsilon.flexmi.feature" installMode="root"/>
       <feature id="org.eclipse.epsilon.picto.feature" installMode="root"/>
-      <feature id="org.eclipse.m2e.sse.ui.feature" installMode="root"/>
+      <!--
+      <feature id="org.eclipse.m2e.lemminx.ui.feature" installMode="root"/>
+      -->
       <feature id="org.eclipse.epp.mpc" installMode="root"/>
       <!--
       <feature id="com.genuitec.eclipse.base.feature" installMode="root"/>
