@@ -52,10 +52,10 @@
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
         <judo-eclipse-zulu-jdk-version>11.0.14.20220204_202811_bba1275c_develop</judo-eclipse-zulu-jdk-version>
-        <judo-epp-common-version>4.22.0.20220204_230123_41dcda45_feature_JNG_3516_UpdateEclipse</judo-epp-common-version>
+        <judo-epp-common-version>4.22.0.20220207_104221_b25849a5_develop</judo-epp-common-version>
         <epsilon-runtime-eclipse-version>1.4.0.20211025_235843_5805ea16_develop</epsilon-runtime-eclipse-version>
-        <emf-genmodel-generator-version>1.0.2.20220206_143501_85483b33_feature_JNG_3516_UpdateEclipse</emf-genmodel-generator-version>
-        <judo-genmodel-generator-version>1.0.1.20220206_145011_74bc3442_feature_JNG_3516_UpdateEclipse</judo-genmodel-generator-version>
+        <emf-genmodel-generator-version>1.0.2.20220207_104254_ef7b394b_develop</emf-genmodel-generator-version>
+        <judo-genmodel-generator-version>1.0.1.20220208_203535_97d95b98_develop</judo-genmodel-generator-version>
 
     </properties>
     <prerequisites>
@@ -311,7 +311,7 @@
                                 		</goals>
                                 	</pluginExecutionFilter>
                                 	<action>
-                                		<ignore></ignore>
+                                		<ignore />
                                 	</action>
                                 </pluginExecution>
                                 <pluginExecution>
@@ -330,7 +330,7 @@
                                 		</goals>
                                 	</pluginExecutionFilter>
                                 	<action>
-                                		<ignore></ignore>
+                                		<ignore />
                                 	</action>
                                 </pluginExecution>
                             </pluginExecutions>
