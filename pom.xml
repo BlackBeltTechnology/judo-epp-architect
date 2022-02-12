@@ -19,6 +19,7 @@
     
     <scm>
         <connection>scm:git:git@github.com:${project-repositoryId}.git</connection>
+        <!--suppress UnresolvedMavenProperty -->
         <developerConnection>scm:git:ssh://${git.username}@github.com:${project-repositoryId}.git
         </developerConnection>
         <url>http://github.com/${project-repositoryId}</url>
@@ -41,7 +42,7 @@
         <maven.compiler.target>11</maven.compiler.target>
         <maven.compiler.source>11</maven.compiler.source>
         
-        <tycho-version>2.5.0</tycho-version>
+        <tycho-version>2.6.0</tycho-version>
         <tycho-extras-version>${tycho-version}</tycho-extras-version>
         <tycho.scmUrl>scm:git:https://github.com/BlackBeltTechnology/judo-epp-architect.git</tycho.scmUrl>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -53,7 +54,7 @@
 
         <judo-eclipse-zulu-jdk-version>11.0.14.20220204_202811_bba1275c_develop</judo-eclipse-zulu-jdk-version>
         <judo-epp-common-version>4.22.0.20220207_104221_b25849a5_develop</judo-epp-common-version>
-        <epsilon-runtime-eclipse-version>1.4.0.20211025_235843_5805ea16_develop</epsilon-runtime-eclipse-version>
+        <epsilon-runtime-eclipse-version>1.4.0.20220212_202907_82dc20eb_develop</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.0.2.20220207_104254_ef7b394b_develop</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.0.1.20220208_203535_97d95b98_develop</judo-genmodel-generator-version>
 
@@ -93,30 +94,20 @@
                     </target>
                 </configuration>
             </plugin>
-            
+
+
             <plugin>
                 <groupId>org.eclipse.tycho</groupId>
                 <artifactId>tycho-packaging-plugin</artifactId>
-                <dependencies>
-                    <dependency>
-                        <groupId>org.eclipse.tycho.extras</groupId>
-                        <artifactId>tycho-buildtimestamp-jgit</artifactId>
-                        <version>${tycho-extras-version}</version>
-                    </dependency>
-                    <dependency>
-                        <groupId>org.eclipse.tycho.extras</groupId>
-                        <artifactId>tycho-sourceref-jgit</artifactId>
-                        <version>${tycho-extras-version}</version>
-                    </dependency>
-                </dependencies>
+                <!--
                 <configuration>
                     <timestampProvider>jgit</timestampProvider>
-                    <jgit.dirtyWorkingTree>ignore</jgit.dirtyWorkingTree>
                     <format>yyyyMMdd-HHmm</format>
                     <sourceReferences>
                         <generate>true</generate>
                     </sourceReferences>
                 </configuration>
+                -->
             </plugin>
 
 
@@ -465,6 +456,7 @@
 					<plugin>
 						<groupId>org.codehaus.mojo</groupId>
 						<artifactId>wagon-maven-plugin</artifactId>
+                        <version>2.0.2</version>
 						<executions>
 							<execution>
 								<id>upload-repository</id>
