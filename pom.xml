@@ -52,11 +52,11 @@
         <project-shortname>judo-epp-architect</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
-        <judo-eclipse-zulu-jdk-version>11.0.14.20220204_202811_bba1275c_develop</judo-eclipse-zulu-jdk-version>
-        <judo-epp-common-version>4.22.0.20220213_103636_174d4715_develop</judo-epp-common-version>
+        <judo-eclipse-zulu-jdk-version>11.0.14.20220301_152411_f177761a_develop</judo-eclipse-zulu-jdk-version>
+        <judo-epp-common-version>4.22.0.20220301_152447_0053c071_develop</judo-epp-common-version>
         <epsilon-runtime-eclipse-version>1.4.0.20220212_202907_82dc20eb_develop</epsilon-runtime-eclipse-version>
-        <emf-genmodel-generator-version>1.0.2.20220212_195247_075b50e5_develop</emf-genmodel-generator-version>
-        <judo-genmodel-generator-version>1.0.1.20220222_205326_ef241ecc_develop</judo-genmodel-generator-version>
+        <emf-genmodel-generator-version>1.0.2.20220301_152315_3cec0ca9_develop</emf-genmodel-generator-version>
+        <judo-genmodel-generator-version>1.0.1.20220309_093555_ad7e77c3_develop</judo-genmodel-generator-version>
 
     </properties>
     <prerequisites>
