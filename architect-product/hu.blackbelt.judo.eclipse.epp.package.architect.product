@@ -412,6 +412,13 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="com.genuitec.eclipse.theming.core.feature" installMode="root"/>
       <feature id="com.genuitec.eclipse.theming.designer.feature" installMode="root"/>
       -->
+      <feature id="net.sourceforge.plantuml.ecore.feature" installMode="root"/>
+      <feature id="net.sourceforge.plantuml.ecore.feature.source" installMode="root"/>
+      <feature id="net.sourceforge.plantuml.feature" installMode="root"/>
+      <feature id="net.sourceforge.plantuml.feature.source" installMode="root"/>
+      <feature id="net.sourceforge.plantuml.lib.elk.feature" installMode="root"/>
+      <feature id="net.sourceforge.plantuml.lib.feature" installMode="root"/>
+      <feature id="net.sourceforge.plantuml.lib.jlatexmath.feature" installMode="root"/>
 
    </features>
 
