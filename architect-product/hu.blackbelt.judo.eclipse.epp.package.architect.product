@@ -243,7 +243,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.mat.feature" installMode="root"/>
       <feature id="org.eclipse.emf.mapping.ecore.editor" installMode="root"/>
       <feature id="org.eclipse.e4.rcp.source" installMode="root"/>
-      <feature id="org.eclipse.ecf.filetransfer.httpclient45.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.common.ui.source" installMode="root"/>
       <feature id="org.eclipse.gmf.runtime.thirdparty" installMode="root"/>
       <feature id="org.eclipse.emf.mwe2.language.sdk" installMode="root"/>
@@ -379,7 +378,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="hu.blackbelt.eclipse.emf.genmodel.generator.feature" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.extras.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.codegen.ecore.ui" installMode="root"/>
-      <feature id="org.eclipse.ecf.filetransfer.httpclient45.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecore.editor" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ide.ui.acceleo" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ide.xtext.source" installMode="root"/>
@@ -402,16 +400,7 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.epsilon.flexmi.dt.feature" installMode="root"/>
       <feature id="org.eclipse.epsilon.flexmi.feature" installMode="root"/>
       <feature id="org.eclipse.epsilon.picto.feature" installMode="root"/>
-      <!--
-      <feature id="org.eclipse.m2e.lemminx.ui.feature" installMode="root"/>
-      -->
       <feature id="org.eclipse.epp.mpc" installMode="root"/>
-      <!--
-      <feature id="com.genuitec.eclipse.base.feature" installMode="root"/>
-      <feature id="com.genuitec.eclipse.common.explorer.jdt.feature" installMode="root"/>
-      <feature id="com.genuitec.eclipse.theming.core.feature" installMode="root"/>
-      <feature id="com.genuitec.eclipse.theming.designer.feature" installMode="root"/>
-      -->
       <feature id="net.sourceforge.plantuml.ecore.feature" installMode="root"/>
       <feature id="net.sourceforge.plantuml.ecore.feature.source" installMode="root"/>
       <feature id="net.sourceforge.plantuml.feature" installMode="root"/>
@@ -419,7 +408,130 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="net.sourceforge.plantuml.lib.elk.feature" installMode="root"/>
       <feature id="net.sourceforge.plantuml.lib.feature" installMode="root"/>
       <feature id="net.sourceforge.plantuml.lib.jlatexmath.feature" installMode="root"/>
-
+      <feature id="org.eclipse.ecf.filetransfer.httpclient5.feature" installMode="root"/>
+      <feature id="org.eclipse.ecf.filetransfer.httpclient5.feature.source" installMode="root"/>
+      <feature id="org.eclipse.m2e.lemminx.feature" installMode="root"/>
+      <feature id="org.eclipse.tm.terminal.connector.local.feature" installMode="root"/>
+      <feature id="org.eclipse.tm.terminal.connector.remote.feature" installMode="root"/>
+      <feature id="org.eclipse.tm.terminal.connector.ssh.feature" installMode="root"/>
+      <feature id="org.eclipse.tm.terminal.connector.telnet.feature" installMode="root"/>
+      <feature id="org.eclipse.tm.terminal.control.feature" installMode="root"/>
+      <feature id="org.eclipse.tm.terminal.feature" installMode="root"/>
+      <feature id="org.eclipse.tm.terminal.view.feature" installMode="root"/>
+      <feature id="org.eclipse.acceleo" installMode="root"/>
+      <feature id="org.eclipse.datatools.connectivity.doc.user" installMode="root"/>
+      <feature id="org.eclipse.datatools.connectivity.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.doc.user" installMode="root"/>
+      <feature id="org.eclipse.datatools.enablement.hsqldb.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.enablement.jdbc.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.enablement.jdt.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.enablement.postgresql.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.enablement.sqlite.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.modelbase.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.data.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.ddl.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.ddlgen.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.parsers.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.results.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.schemaobjecteditor.feature" installMode="root"/>
+      <feature id="org.eclipse.datatools.sqldevtools.sqlbuilder.feature" installMode="root"/>
+      <feature id="org.eclipse.e4.core.tools.feature" installMode="root"/>
+      <feature id="org.eclipse.e4.core.tools.feature.source" installMode="root"/>
+      <feature id="org.eclipse.eclemma.feature" installMode="root"/>
+      <feature id="org.eclipse.egit.gitflow.feature" installMode="root"/>
+      <feature id="org.eclipse.egit.mylyn" installMode="root"/>
+      <feature id="org.eclipse.emf.compare" installMode="root"/>
+      <feature id="org.eclipse.emf.compare.diagram.gmf" installMode="root"/>
+      <feature id="org.eclipse.emf.compare.diagram.sirius" installMode="root"/>
+      <feature id="org.eclipse.emf.compare.egit" installMode="root"/>
+      <feature id="org.eclipse.emf.compare.ide.ui" installMode="root"/>
+      <feature id="org.eclipse.emf.compare.uml2" installMode="root"/>
+      <feature id="org.eclipse.emf.ecp.license.feature" installMode="root"/>
+      <feature id="org.eclipse.emf.edapt.runtime.feature" installMode="root"/>
+      <feature id="org.eclipse.emf.edapt.runtime.feature.source" installMode="root"/>
+      <feature id="org.eclipse.equinox.server.p2" installMode="root"/>
+      <feature id="org.eclipse.jgit.gpg.bc" installMode="root"/>
+      <feature id="org.eclipse.jst.web_core.feature" installMode="root"/>
+      <feature id="org.eclipse.jst.web_js_support.feature" installMode="root"/>
+      <feature id="org.eclipse.jst.web_ui.feature" installMode="root"/>
+      <feature id="org.eclipse.jst.web_userdoc.feature" installMode="root"/>
+      <feature id="org.eclipse.linuxtools.docker.editor.ls.feature" installMode="root"/>
+      <feature id="org.eclipse.linuxtools.docker.feature" installMode="root"/>
+      <feature id="org.eclipse.linuxtools.jdt.docker.launcher.feature" installMode="root"/>
+      <feature id="org.eclipse.m2e.feature.source" installMode="root"/>
+      <feature id="org.eclipse.m2e.lemminx.feature.source" installMode="root"/>
+      <feature id="org.eclipse.m2e.logback.feature.source" installMode="root"/>
+      <feature id="org.eclipse.m2e.pde.feature" installMode="root"/>
+      <feature id="org.eclipse.m2e.pde.feature.source" installMode="root"/>
+      <feature id="org.eclipse.m2e.sdk.feature" installMode="root"/>
+      <feature id="org.eclipse.m2e.sse.ui.feature" installMode="root"/>
+      <feature id="org.eclipse.m2e.sse.ui.feature.source" installMode="root"/>
+      <feature id="org.eclipse.mylyn.commons" installMode="root"/>
+      <feature id="org.eclipse.mylyn.commons.identity" installMode="root"/>
+      <feature id="org.eclipse.mylyn.commons.notifications" installMode="root"/>
+      <feature id="org.eclipse.mylyn.commons.repositories" installMode="root"/>
+      <feature id="org.eclipse.mylyn.context_feature" installMode="root"/>
+      <feature id="org.eclipse.mylyn.discovery" installMode="root"/>
+      <feature id="org.eclipse.mylyn.monitor" installMode="root"/>
+      <feature id="org.eclipse.mylyn.team_feature" installMode="root"/>
+      <feature id="org.eclipse.mylyn_feature" installMode="root"/>
+      <feature id="org.eclipse.tm4e.feature" installMode="root"/>
+      <feature id="org.eclipse.uml2" installMode="root"/>
+      <feature id="org.eclipse.uml2.codegen.ecore.ui" installMode="root"/>
+      <feature id="org.eclipse.uml2.codegen.ecore.ui.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.common" installMode="root"/>
+      <feature id="org.eclipse.uml2.common.edit" installMode="root"/>
+      <feature id="org.eclipse.uml2.common.edit.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.common.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.doc" installMode="root"/>
+      <feature id="org.eclipse.uml2.doc.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.examples" installMode="root"/>
+      <feature id="org.eclipse.uml2.examples.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.sdk" installMode="root"/>
+      <feature id="org.eclipse.uml2.sdk.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.uml" installMode="root"/>
+      <feature id="org.eclipse.uml2.uml.edit" installMode="root"/>
+      <feature id="org.eclipse.uml2.uml.edit.source" installMode="root"/>
+      <feature id="org.eclipse.uml2.uml.source" installMode="root"/>
+      <feature id="org.eclipse.wst.common_core.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.common_ui.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.jsdt.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.json_core.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.json_ui.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.server_adapters.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.server_core.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.server_ui.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.server_userdoc.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.web_core.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.web_js_support.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.web_ui.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.web_userdoc.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.ws_core.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.ws_ui.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.ws_userdoc.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.xml.xpath2.processor.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.xml_core.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.xml_ui.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.xml_userdoc.feature" installMode="root"/>
+      <feature id="org.eclipse.wst.xsl.feature" installMode="root"/>
+      <feature id="org.eclipse.xsd" installMode="root"/>
+      <feature id="org.eclipse.xsd.doc" installMode="root"/>
+      <feature id="org.eclipse.xsd.ecore.converter" installMode="root"/>
+      <feature id="org.eclipse.xsd.ecore.converter.source" installMode="root"/>
+      <feature id="org.eclipse.xsd.edit" installMode="root"/>
+      <feature id="org.eclipse.xsd.edit.source" installMode="root"/>
+      <feature id="org.eclipse.xsd.editor" installMode="root"/>
+      <feature id="org.eclipse.xsd.editor.source" installMode="root"/>
+      <feature id="org.eclipse.xsd.mapping" installMode="root"/>
+      <feature id="org.eclipse.xsd.mapping.editor" installMode="root"/>
+      <feature id="org.eclipse.xsd.mapping.editor.source" installMode="root"/>
+      <feature id="org.eclipse.xsd.mapping.source" installMode="root"/>
+      <feature id="org.eclipse.xsd.sdk" installMode="root"/>
+      <feature id="org.eclipse.xsd.source" installMode="root"/>
+      <feature id="org.sonatype.tycho.m2e.feature" installMode="root"/>
+      <feature id="m2e.chromatic.feature" installMode="root"/>
    </features>
 
    <configurations>
