@@ -250,7 +250,6 @@
       <unit id="org.eclipse.e4.core.tools.feature.source.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.eclemma.feature.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.egit.gitflow.feature.feature.group" version="0.0.0"/>
-      <unit id="org.eclipse.egit.mylyn.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.emf.ecp.license.feature.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.equinox.server.p2.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.jst.web_core.feature.feature.group" version="0.0.0"/>
@@ -282,6 +281,12 @@
       <unit id="org.eclipse.wst.xsl.feature.feature.group" version="0.0.0"/>
       <unit id="org.sonatype.tycho.m2e.feature.feature.group" version="0.0.0"/>
       <unit id="m2e.chromatic.feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mylyn.commons.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mylyn.commons.identity.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mylyn.commons.notifications.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mylyn.commons.repositories.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mylyn.context_feature.feature.group" version="0.0.0"/>
+      <unit id="org.eclipse.mylyn.team_feature.feature.group" version="0.0.0"/>    
     </location>
 
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
