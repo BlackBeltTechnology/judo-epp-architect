@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <?pde?>
-<target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1605888529751">
+<target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1672827034206">
   <locations>
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
       <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/11.0.16.20220923_132706_abe61764_develop"/>
@@ -300,7 +300,7 @@
     </location>
 
     <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-      <repository location="https://nexus.judo.technology/repository/p2/epsilon-runtime-eclipse/1.5.3"/>
+      <repository location="https://nexus.judo.technology/repository/p2/epsilon-runtime-eclipse/1.5.4.20230104_100116_1be597ba_develop"/>
       <unit id="hu.blackbelt.epsilon.runtime.feature.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.epsilon.core.feature.feature.group" version="0.0.0"/>
