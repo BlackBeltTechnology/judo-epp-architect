@@ -2,7 +2,7 @@
 
 JUDO_ECLIPSE_BIN=/usr/lib/judo-designer
 
-JDK_PATH=$JUDO_ECLIPSE_BIN/plugins/$(ls /usr/lib/judo-designer/plugins | grep hu.blackbelt.judo.eclipse.jdk.zulu)
+# JDK_PATH=$JUDO_ECLIPSE_BIN/plugins/$(ls /usr/lib/judo-designer/plugins | grep hu.blackbelt.judo.eclipse.jdk.zulu)
 
 chmod -R 755 $JDK_PATH/jdk/jre/bin
 chmod 755 $JDK_PATH/jdk/jre/lib/jexec
