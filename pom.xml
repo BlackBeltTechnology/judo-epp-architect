@@ -52,16 +52,59 @@
         <project-shortname>judo-epp-architect</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
-        <judo-eclipse-zulu-jdk-version>11.0.16.20220923_132706_abe61764_develop</judo-eclipse-zulu-jdk-version>
-		<judo-epp-common-version>4.23.1</judo-epp-common-version>
+        <judo-epp-common-version>4.26.0.20230110_101424_5c3a7fd3_feature_JNG_4204_Java17</judo-epp-common-version>
         <epsilon-runtime-eclipse-version>1.5.4.20230104_100116_1be597ba_develop</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.1.0</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.1.1</judo-genmodel-generator-version>
-
     </properties>
+
     <prerequisites>
         <maven>3.8.3</maven>
     </prerequisites>
+
+    <repositories>
+        <repository>
+            <id>justj</id>
+            <url>https://download.eclipse.org/justj/jres/17/updates/release/</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
+            <id>epsilon-runtime-eclipse</id>
+            <url>mvn:hu.blackbelt.epsilon:hu.blackbelt.epsilon.runtime.site:${epsilon-runtime-eclipse-version}:zip</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
+            <id>judo-epp-commons</id>
+            <url>mvn:hu.blackbelt.judo.eclipse.epp:hu.blackbelt.judo.eclipse.epp.package.common.site:${judo-epp-common-version}:zip</url>
+            <layout>p2</layout>
+        </repository>
+
+<!--
+
+	<parent>
+        <groupId>hu.blackbelt.eclipse</groupId>
+        <artifactId>hu.blackbelt.eclipse.emf.genmodel.generator</artifactId>
+	    <version>${revision}</version>
+	</parent>
+	<artifactId>hu.blackbelt.eclipse.emf.genmodel.generator.helper.site</artifactId>
+
+-->
+
+        <repository>
+            <id>emf-genmodel-generator</id>
+            <url>mvn:hu.blackbelt.eclipse:hu.blackbelt.eclipse.emf.genmodel.generator.helper.site:${emf-genmodel-generator-version}:zip</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
+            <id>judo-genmodel-generator</id>
+            <url>mvn:hu.blackbelt.judo:hu.blackbelt.judo.eclipse.emf.genmodel.generator.site:${judo-genmodel-generator-version}:zip</url>
+            <layout>p2</layout>
+        </repository>
+
+    </repositories>
 
     <build>
         <plugins>
@@ -77,6 +120,7 @@
                 <artifactId>target-platform-configuration</artifactId>
                 <configuration>
                     <includePackedArtifacts>true</includePackedArtifacts>
+                    <executionEnvironment>org.eclipse.justj.openjdk.hotspot.jre.full.stripped-17</executionEnvironment>
                     <!-- The Parallel Package feature.xml includes a number of other
                      features that are marked as optional, and unfortunately they
                      seem to be missing in Mars. Ignoring these options features
@@ -85,13 +129,11 @@
                      <optionalDependencies>ignore</optionalDependencies>
                      </dependency-resolution>
                      -->
-                    <target>
-                        <artifact>
-						    <groupId>hu.blackbelt.judo.eclipse.epp</groupId>
-						    <artifactId>hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition</artifactId>
-                            <version>${project.version}</version>
-                        </artifact>
-                    </target>
+                    <dependency-resolution>
+                        <profileProperties>
+                            <org.eclipse.justj.buildtime>true</org.eclipse.justj.buildtime>
+                        </profileProperties>
+                    </dependency-resolution>
                 </configuration>
             </plugin>
 
@@ -342,7 +384,6 @@
                 </property>
             </activation>
             <modules>
-                <module>architect-targetdefinition</module>
                 <module>architect</module>
                 <module>architect-feature</module>
                 <module>architect-product</module>
