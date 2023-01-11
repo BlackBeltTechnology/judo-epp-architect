@@ -81,17 +81,6 @@
             <layout>p2</layout>
         </repository>
 
-<!--
-
-	<parent>
-        <groupId>hu.blackbelt.eclipse</groupId>
-        <artifactId>hu.blackbelt.eclipse.emf.genmodel.generator</artifactId>
-	    <version>${revision}</version>
-	</parent>
-	<artifactId>hu.blackbelt.eclipse.emf.genmodel.generator.helper.site</artifactId>
-
--->
-
         <repository>
             <id>emf-genmodel-generator</id>
             <url>mvn:hu.blackbelt.eclipse:hu.blackbelt.eclipse.emf.genmodel.generator.helper.site:${emf-genmodel-generator-version}:zip</url>
