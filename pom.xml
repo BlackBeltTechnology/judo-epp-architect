@@ -62,12 +62,6 @@
         <maven>3.8.3</maven>
     </prerequisites>
 
-    <!--
-      <repository location="https://nexus.judo.technology/repository/p2/judo-epp-common/4.23.1"/>
-      <repository location="https://nexus.judo.technology/repository/p2/emf-genmodel-generator/1.1.0"/>
-      <repository location="https://nexus.judo.technology/repository/p2/judo-genmodel-generator/1.1.1"/>
-      <repository location="https://nexus.judo.technology/repository/p2/epsilon-runtime-eclipse/1.5.4.20230104_100116_1be597ba_develop"/>
-    -->
     <repositories>
         <repository>
             <id>justj</id>
