@@ -83,7 +83,7 @@
 
         <repository>
             <id>emf-genmodel-generator</id>
-            <url>mvn:hu.blackbelt.eclipse:hu.blackbelt.eclipse.emf.genmodel.generator.helper.site:${emf-genmodel-generator-version}:zip</url>
+            <url>mvn:hu.blackbelt.eclipse:hu.blackbelt.eclipse.emf.genmodel.generator.site:${emf-genmodel-generator-version}:zip</url>
             <layout>p2</layout>
         </repository>
 
