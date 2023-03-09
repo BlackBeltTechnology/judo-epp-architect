@@ -132,16 +132,6 @@ jobs:
           -DskipModules=true \
           deploy
 
-#      - name: 🔎 Sonar Metrics
-#        if: steps.context.outputs.branch == 'develop'
-#        continue-on-error: true
-#        run: |-
-#          ./mvnw -B -Dstyle.color=always \
-#          -Dsonar.projectKey=judo-epp-architect \
-#          -Dsonar.host.url=https://sonar.judo.technology \
-#          -Dsonar.login=${{ secrets.JUDO_SONAR_TOKEN }} \
-#          sonar:sonar
-
 ##########################
 # MAVEN BUILD END
 ##########################
@@ -212,21 +202,6 @@ jobs:
             https://nexus.judo.technology/repository/p2/judo-epp-architect/${{ steps.version.outputs.version }}/judo-architect_${{ steps.version.outputs.version }}-win32.win32.x86_64.exe
           draft: true
           prerelease: true
-
-#      - name: 📖 Create release
-#        if: |-
-#          ${{ always() &&
-#          (startsWith(github.head_ref, 'develop') || github.ref == 'refs/heads/develop') &&
-#          job.status == 'success' }}
-#        uses: ncipollo/release-action@v1
-#        with:
-#          token: ${{ secrets.GITHUB_TOKEN }}
-#          name: v${{ steps.version.outputs.version }}
-#          tag: v${{ steps.version.outputs.version }}
-#          generateReleaseNotes: false
-#          body: ${{steps.create_changelog.outputs.changelog}}
-#          draft: false
-#          prerelease: true
 
       - name: 🎤 Create message
         id: message
