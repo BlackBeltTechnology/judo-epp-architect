@@ -36,4 +36,7 @@ instructions.configure=\
   org.eclipse.equinox.p2.touchpoint.eclipse.addRepository(type:0,location:https${#58}//nexus.judo.technology/repository/p2/judo-eclipse-development/develop,name:JUDO Eclipse Development Update Site);\
   org.eclipse.equinox.p2.touchpoint.eclipse.addRepository(type:1,location:https${#58}//nexus.judo.technology/repository/p2/judo-eclipse-development/develop,name:JUDO Eclipse Development Update Site);\
   org.eclipse.equinox.p2.touchpoint.eclipse.addRepository(type:0,location:https${#58}//nexus.judo.technology/repository/p2/judo-meta-jsl/develop,name:JUDO Eclipse Development Update Site);\
-  org.eclipse.equinox.p2.touchpoint.eclipse.addRepository(type:1,location:https${#58}//nexus.judo.technology/repository/p2/judo-meta-jsl/develop,name:JUDO Eclipse Development Update Site);
+  org.eclipse.equinox.p2.touchpoint.eclipse.addRepository(type:1,location:https${#58}//nexus.judo.technology/repository/p2/judo-meta-jsl/develop,name:JUDO Eclipse Development Update Site);\
+  org.eclipse.equinox.p2.touchpoint.eclipse.addRepository(type:0,location:https${#58}//nexus.judo.technology/repository/p2/judo-meta-esm/develop,name:JUDO Designer Update Site);\
+  org.eclipse.equinox.p2.touchpoint.eclipse.addRepository(type:1,location:https${#58}//nexus.judo.technology/repository/p2/judo-meta-esm/develop,name:JUDO Designer Update Site);
+  
