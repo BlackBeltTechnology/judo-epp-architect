@@ -49,7 +49,7 @@
         <maven.compiler.target>17</maven.compiler.target>
         <maven.compiler.source>17</maven.compiler.source>
         
-        <tycho-version>2.7.3</tycho-version>
+        <tycho-version>3.0.3</tycho-version>
         <tycho-extras-version>${tycho-version}</tycho-extras-version>
         <tycho.scmUrl>scm:git:https://github.com/BlackBeltTechnology/judo-epp-architect.git</tycho.scmUrl>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
