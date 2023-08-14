@@ -229,7 +229,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.ecore.xcore.sdk" installMode="root"/>
       <feature id="org.eclipse.equinox.p2.core.feature.source" installMode="root"/>
       <feature id="org.eclipse.sirius.specifier.ide.ui.source" installMode="root"/>
-      <feature id="org.eclipse.acceleo.ui.interpreter.source" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.aql.source" installMode="root"/>
       <feature id="org.eclipse.platform.source" installMode="root"/>
       <feature id="org.eclipse.xtend.sdk" installMode="root"/>
@@ -269,7 +268,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.doc" installMode="root"/>
       <feature id="org.eclipse.sirius.runtime.ide.ui.source" installMode="root"/>
       <feature id="org.eclipse.license" installMode="root"/>
-      <feature id="org.eclipse.acceleo.ui.interpreter" installMode="root"/>
       <feature id="org.eclipse.sirius.properties.feature.source" installMode="root"/>
       <feature id="org.eclipse.emf.common.ui" installMode="root"/>
       <feature id="org.eclipse.emf.converter.source" installMode="root"/>
@@ -381,7 +379,6 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.emf.databinding" installMode="root"/>
       <feature id="org.eclipse.sirius.samples.properties.feature" installMode="root"/>
       <feature id="org.eclipse.emf.ecoretools.design" installMode="root"/>
-      <feature id="org.eclipse.emf.ecoretools.sdk" installMode="root"/>
       <feature id="org.eclipse.jgit" installMode="root"/>
       <feature id="org.eclipse.jgit.http.apache" installMode="root"/>
       <feature id="org.eclipse.jgit.lfs" installMode="root"/>
@@ -516,6 +513,11 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.xsd.sdk" installMode="root"/>
       <feature id="org.eclipse.xsd.source" installMode="root"/>
       <feature id="org.sonatype.tycho.m2e.feature.source" installMode="root"/>
+<!--
+      <feature id="com.jaspersoft.studio.feature"/>
+      <feature id="net.sf.jasperreports.feature"/>
+      <feature id="net.sf.jasperreports.samples.feature"/>
+-->
    </features>
 
    <configurations>
