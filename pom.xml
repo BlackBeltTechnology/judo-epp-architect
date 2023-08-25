@@ -94,6 +94,18 @@
         </repository>
 
         <repository>
+            <id>eclipse-epsilon</id>
+            <url>http://download.eclipse.org/epsilon/updates/2.4/</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
+            <id>eclipse-orbit</id>
+            <url>https://download.eclipse.org/tools/orbit/downloads/drops/R20230531010532/repository</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
             <id>epsilon-runtime-eclipse</id>
             <url>mvn:hu.blackbelt.epsilon:hu.blackbelt.epsilon.runtime.site:${epsilon-runtime-eclipse-version}:zip:site</url>
             <layout>p2</layout>
