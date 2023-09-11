@@ -45,12 +45,13 @@
     
     <properties>
         <revision>1.0.0-SNAPSHOT</revision>
+        <qualifier>-SNAPSHOT</qualifier>
 
         <maven.compiler.target>17</maven.compiler.target>
         <maven.compiler.source>17</maven.compiler.source>
         
         <maven>3.9.3</maven>
-        <tycho-version>4.0.1</tycho-version>
+        <tycho-version>4.0.2</tycho-version>
         <tycho-extras-version>${tycho-version}</tycho-extras-version>
         <tycho.scmUrl>scm:git:https://github.com/BlackBeltTechnology/judo-epp-architect.git</tycho.scmUrl>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -100,12 +101,6 @@
         </repository>
 
         <repository>
-            <id>eclipse-orbit</id>
-            <url>https://download.eclipse.org/tools/orbit/downloads/drops/R20230531010532/repository</url>
-            <layout>p2</layout>
-        </repository>
-
-        <repository>
             <id>epsilon-runtime-eclipse</id>
             <url>mvn:hu.blackbelt.epsilon:hu.blackbelt.epsilon.runtime.site:${epsilon-runtime-eclipse-version}:zip:site</url>
             <layout>p2</layout>
@@ -135,7 +130,7 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-            <version>1.2.11</version>
+            <version>1.4.11</version>
         </dependency>
     </dependencies>
 
