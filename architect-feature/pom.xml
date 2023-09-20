@@ -24,6 +24,8 @@
     <version>${revision}</version>
   </parent>
 
+  <name>Judo :: Epp :: Package :: Architect :: Feature</name>
+
   <artifactId>hu.blackbelt.judo.eclipse.epp.package.architect.feature</artifactId>
   <packaging>eclipse-feature</packaging>
 

@@ -1,34 +1,34 @@
 #!/bin/bash
 
-JUDO_ECLIPSE_BIN=/usr/lib/judo-designer
+JUDO_ECLIPSE_BIN=/usr/lib/judo-architect
 
-# JDK_PATH=$JUDO_ECLIPSE_BIN/plugins/$(ls /usr/lib/judo-designer/plugins | grep hu.blackbelt.judo.eclipse.jdk.zulu)
+# JDK_PATH=$JUDO_ECLIPSE_BIN/plugins/$(ls /usr/lib/judo-architect/plugins | grep hu.blackbelt.judo.eclipse.jdk.zulu)
 
 chmod -R 755 $JDK_PATH/jdk/jre/bin
 chmod 755 $JDK_PATH/jdk/jre/lib/jexec
 chmod -R 755 $JDK_PATH/jdk/bin
 chmod 755 $JDK_PATH/jdk/lib/jexec
-chmod 755 $JUDO_ECLIPSE_BIN/judo-designer
+chmod 755 $JUDO_ECLIPSE_BIN/judo-architect
 chmod 755 $JUDO_ECLIPSE_BIN/add-menuitem.sh
 chmod 755 $JUDO_ECLIPSE_BIN/remove-menuitem.sh
 
 #  Pathing lombok to be on absolute path.
-sed -i -e "s/\-javaagent\:lombok\.jar/\-javaagent:$(echo $JUDO_ECLIPSE_BIN | sed -e 's/\\/\\\\/g; s/\//\\\//g; s/&/\\\&/g')\/lombok.jar/g" $JUDO_ECLIPSE_BIN/judo-designer.ini
-sed -i -e "s/\-Dosgi\.instance\.area\.default\=\@user\.dir\/judo\-designer\-workspace/\-Dosgi\.instance\.area\.default\=\@user\.home\/judo\-designer\-workspace/g" $JUDO_ECLIPSE_BIN/judo-designer.ini
+sed -i -e "s/\-javaagent\:lombok\.jar/\-javaagent:$(echo $JUDO_ECLIPSE_BIN | sed -e 's/\\/\\\\/g; s/\//\\\//g; s/&/\\\&/g')\/lombok.jar/g" $JUDO_ECLIPSE_BIN/judo-architect.ini
+sed -i -e "s/\-Dosgi\.instance\.area\.default\=\@user\.dir\/judo\-architect\-workspace/\-Dosgi\.instance\.area\.default\=\@user\.home\/judo\-architect\-workspace/g" $JUDO_ECLIPSE_BIN/judo-architect.ini
 
 TMP_DIR=`mktemp --directory`
-DESKTOP_FILE=$TMP_DIR/judo-designer.desktop
+DESKTOP_FILE=$TMP_DIR/judo-architect.desktop
 cat << EOF > $DESKTOP_FILE
 [Desktop Entry]
 Version=1.0
 Encoding=UTF-8
-Name=Judo Designer
-Keywords=judo, designer, uml, modeler
-Comment=Judo  designer
+Name=Judo Architect
+Keywords=judo, architect, uml, modeler
+Comment=Judo  Architect
 Type=Application
 Categories=Development;IDE
 Terminal=false
-Exec="$JUDO_ECLIPSE_BIN/judo-designer" %u
+Exec="$JUDO_ECLIPSE_BIN/judo-architect" %u
 Icon=$JUDO_ECLIPSE_BIN/icon.xpm
 EOF
 

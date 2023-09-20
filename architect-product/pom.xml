@@ -31,6 +31,7 @@
                 </configuration>
             </plugin>
             
+            
             <plugin>
                 <groupId>org.eclipse.tycho</groupId>
                 <artifactId>tycho-p2-director-plugin</artifactId>
@@ -43,7 +44,7 @@
                     </execution>
                     <execution>
                         <id>archive-products</id>
-                        <phase>integration-test</phase>
+                        <phase>verify</phase>
                         <goals>
                             <goal>archive-products</goal>
                         </goals>
@@ -69,6 +70,55 @@
             </plugin>
 
             <plugin>
+              <groupId>name.abuchen</groupId>
+              <artifactId>fix-info-plist-maven-plugin</artifactId>
+              <version>1.7</version>
+              <executions>
+                <execution>
+                  <id>fix-info-plist</id>
+                  <phase>package</phase>
+                  <goals>
+                    <goal>fix-info-plist</goal>
+                  </goals>
+                </execution>
+              </executions>
+              <configuration>
+                <productId>hu.blackbelt.judo.eclipse.epp.package.architect.product</productId>
+                <appName>JudoArchitect.app</appName>
+                <properties>
+<!--
+                    <property>
+                    <name>CFBundleGetInfoString</name>
+                    <value>Replace default Eclipse copyright with your own.</value>
+                  </property>
+                  <property>
+                    <name>Eclipse</name>
+                    <value />
+                  </property>
+                  <property>
+                    <name>CFBundleTypeExtensions</name>
+                    <value>[comma,separated,array,values]</value>
+                  </property>
+                  <property>
+                    <name>CFBundleDocumentTypes</name>
+                    <value><![CDATA[<array><dict><key>CFBundleTypeIconFiles</key><array><string>rip-22x29.png</string></array></dict></array>]]></value>
+                  </property> -->
+
+                  <property>
+                      <name>NSAppTransportSecurity</name>
+                      <value><![CDATA[<dict><key>NSAllowsArbitraryLoads</key><true/></dict>]]></value>
+                  </property>
+
+                  <property>
+                      <name>NSRequiresAquaSystemAppearance</name>
+                      <value><![CDATA[<true/>]]></value>
+                  </property>
+
+                </properties>
+              </configuration>
+            </plugin>
+
+            <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.10.1</version>
@@ -89,6 +139,41 @@
             </plugin>
 
         </plugins>
+        <pluginManagement>
+        	<plugins>
+        		<!--This plugin's configuration is used to store Eclipse m2e settings only. It has no influence on the Maven build itself.-->
+        		<plugin>
+        			<groupId>org.eclipse.m2e</groupId>
+        			<artifactId>lifecycle-mapping</artifactId>
+        			<version>1.0.0</version>
+        			<configuration>
+        				<lifecycleMappingMetadata>
+        					<pluginExecutions>
+        						<pluginExecution>
+        							<pluginExecutionFilter>
+        								<groupId>
+        									org.codehaus.mojo
+        								</groupId>
+        								<artifactId>
+        									build-helper-maven-plugin
+        								</artifactId>
+        								<versionRange>
+        									[1.9.1,)
+        								</versionRange>
+        								<goals>
+        									<goal>parse-version</goal>
+        								</goals>
+        							</pluginExecutionFilter>
+        							<action>
+        								<ignore></ignore>
+        							</action>
+        						</pluginExecution>
+        					</pluginExecutions>
+        				</lifecycleMappingMetadata>
+        			</configuration>
+        		</plugin>
+        	</plugins>
+        </pluginManagement>
     </build>
     <profiles>
         <profile>
@@ -129,7 +214,7 @@
                                                 Integer sizeInBytes = project.getProperty('install.size.bytes') as Integer
                                                 project.setNewProperty('install.size.kb', Math.round(sizeInBytes / 1024).toString());
                                             ]]></script>
-
+                                            
                                             <copy file="${project.basedir}/install.nsi"
                                             todir="${project.build.directory}/products"/>
                                             <condition property="is.windows">
@@ -141,7 +226,7 @@
                                             <condition property="is.windows">
                                                 <os family="windows"/>
                                             </condition>
-                                            
+
                                             <!--
                                             <move todir="${project.build.directory}/_">
                                                 <fileset dir="${project.build.directory}/products/${project.artifactId}/win32/win32/x86_64"/>
@@ -159,6 +244,7 @@
                                                 <arg value="-DCONTEXT_MENU=Open in ${applicationLongName}"/>
                                                 <arg value="-DINPUT_DIR=${project.build.directory}/products/${project.artifactId}/win32/win32/x86_64"/>
                                                 <arg value="-DDATE=${project.version}"/>
+                                                <arg value="-DEXTRA_DIR=${basedir}/extra-win"/>
                                                 <arg value="-V4"/>
                                                 <arg value="-DINSTALLSIZE=${install.size.kb}"/>
                                                 <arg line="-X&quot;SetCompressor /SOLID lzma&quot;"/>
@@ -219,7 +305,6 @@
                 </plugins>
             </build>
         </profile>
-
         <profile>
             <id>build-deb-installer-aarch64</id>
             <build>
@@ -254,7 +339,7 @@
                 </plugins>
             </build>
         </profile>
-
+        
         <profile>
             <id>build-rpm-installer</id>
             <build>
@@ -268,7 +353,7 @@
                             <license>EPL</license>
                             <distribution>${applicationLongName}</distribution>
                             <summary>Judo Low code platform</summary>
-                            <url>https:/judo.technology</url>
+                            <url>https://judo.codes</url>
                             <group>Software/Development</group>
                             
                             <defaultUsername>root</defaultUsername>
