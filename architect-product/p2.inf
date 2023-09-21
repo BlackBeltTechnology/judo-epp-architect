@@ -5,7 +5,7 @@ properties.0.name = org.eclipse.equinox.p2.type.product
 properties.0.value = true
 
 properties.1.name = org.eclipse.equinox.p2.description
-properties.1.value = Release of the Judo Report package.
+properties.1.value = Release of the Judo Architect package.
 
 properties.2.name = org.eclipse.equinox.p2.provider
 properties.2.value = BlackBelt Technology
@@ -19,7 +19,7 @@ properties.2.value = BlackBelt Technology
 # of everything below the old main package feature. In order to prevent such
 # upgrades we add an artificial lower limit of the IU to the p2 metadata.
 
-update.id = epp.package.report
+update.id = epp.package.architect
 update.range = [0, $version$)
 update.severity = 0
 update.description = Eclipse package upgrade from versions before Eclipse Neon (4.6) is not possible. See bug 332989.
