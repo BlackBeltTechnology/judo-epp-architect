@@ -27,7 +27,7 @@ openFile
       <programArgsLin>--launcher.GTK_version
 2
       </programArgsLin>
-      <vmArgs>-Dosgi.requiredJavaVersion=21
+      <vmArgs>-Dosgi.requiredJavaVersion=17
 -Dosgi.instance.area.default=@user.home/judo-architect-workspace
 -Xms512m
 -Xmx2048m
@@ -425,10 +425,14 @@ Java and all Java-based trademarks are trademarks of Oracle Corporation in the U
       <feature id="org.eclipse.jst.web_js_support.feature"/>
       <feature id="org.eclipse.jst.web_ui.feature"/>
       <feature id="org.eclipse.jst.web_userdoc.feature"/>
+      <!--
       <feature id="org.eclipse.m2e.lemminx.feature"/>
+      -->
       <feature id="org.eclipse.m2e.logback.feature"/>
       <feature id="org.eclipse.m2e.pde.feature"/>
+      <!--
       <feature id="org.eclipse.m2e.sdk.feature"/>
+      -->
       <feature id="org.eclipse.tm4e.feature"/>
       <feature id="org.eclipse.uml2"/>
       <feature id="org.eclipse.uml2.codegen.ecore.ui"/>
