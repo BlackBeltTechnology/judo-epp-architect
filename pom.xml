@@ -47,11 +47,11 @@
         <revision>1.0.0-SNAPSHOT</revision>
         <qualifier>-SNAPSHOT</qualifier>
 
-        <maven.compiler.target>17</maven.compiler.target>
-        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.source>21</maven.compiler.source>
         
-        <maven>3.9.3</maven>
-        <tycho-version>4.0.7</tycho-version>
+        <maven>3.9.9</maven>
+        <tycho-version>4.0.9</tycho-version>
         <tycho-extras-version>${tycho-version}</tycho-extras-version>
         <tycho.scmUrl>scm:git:https://github.com/BlackBeltTechnology/judo-epp-architect.git</tycho.scmUrl>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -61,7 +61,7 @@
         <project-shortname>judo-epp-architect</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-epp-architect</project-repositoryId>
 
-        <judo-epp-common-version>4.29.0.20240410_065423_a90724bb_develop</judo-epp-common-version>
+        <judo-epp-common-version>4.33.0-SNAPSHOT</judo-epp-common-version>
         <epsilon-runtime-eclipse-version>1.5.4.20240414_042100_3279622b_develop</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.1.1.20240410_065331_3400dfa6_develop</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.1.2.20240410_075618_a6090f79_develop</judo-genmodel-generator-version>
@@ -90,7 +90,7 @@
     <repositories>
         <repository>
             <id>justj</id>
-            <url>https://download.eclipse.org/justj/jres/17/updates/release/</url>
+            <url>https://download.eclipse.org/justj/jres/21/updates/release/</url>
             <layout>p2</layout>
         </repository>
 
@@ -148,7 +148,7 @@
                 <artifactId>target-platform-configuration</artifactId>
 
                 <configuration>
-                    <executionEnvironment>org.eclipse.justj.openjdk.hotspot.jre.full.stripped-17</executionEnvironment>
+                    <executionEnvironment>org.eclipse.justj.openjdk.hotspot.jre.full.stripped-21</executionEnvironment>
                     <!--
                     <resolveWithExecutionEnvironmentConstraints>false</resolveWithExecutionEnvironmentConstraints>
                     -->
