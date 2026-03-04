@@ -1,0 +1,30 @@
+# Judo EPP Architect
+
+> A custom Eclipse IDE distribution ("Judo Architect") tailored for JUDO model-driven development, packaging Eclipse SDK with EMF, Sirius, Xtext, and JUDO-specific tooling into a ready-to-use IDE.
+
+Key facts:
+- Java 21, Maven 3.9.9 with Eclipse Tycho 4.0.13
+- 3-module build: branding plugin, feature, and product assembly
+- Packages 150+ Eclipse features (EMF, Sirius, Xtext, JDT, PDE, Git, PlantUML, Data Tools, UML2, etc.)
+- Multi-platform: tar.gz (Linux/macOS), zip (Windows), plus DEB, RPM, and NSIS installers for x86_64 and aarch64
+- Bundles JustJ OpenJDK 21 and Lombok as a Java agent
+- License: Eclipse Public License 2.0 (EPL-2.0)
+
+## Docs
+
+- [AGENTS.md](AGENTS.md): Comprehensive project documentation — architecture, build commands, profiles, configuration, and development environment
+- [CONTRIBUTING.md](CONTRIBUTING.md): Contribution guidelines, prerequisites, submission process, and build commands
+- [.github/CIFLOW.md](.github/CIFLOW.md): CI/CD pipeline documentation — branching model, versioning, and GitHub Actions workflows
+
+## Modules
+
+- [architect/plugin.xml](architect/plugin.xml): Branding plugin — splash screen, product icons, About dialog, default IDE preferences (`plugin_customization.ini`)
+- [architect-feature/feature.xml](architect-feature/feature.xml): Eclipse feature definition — groups the branding plugin and declares required Eclipse platform plugin imports
+- [architect-product/hu.blackbelt.judo.eclipse.epp.package.architect.product](architect-product/hu.blackbelt.judo.eclipse.epp.package.architect.product): Product definition — assembles 150+ Eclipse features into the final IDE distribution with JVM args, launcher config, and platform-specific settings
+
+## Optional
+
+- [pom.xml](pom.xml): Root POM with Tycho configuration, p2 repositories, dependency management, and all build profiles
+- [architect-product/install.nsi](architect-product/install.nsi): NSIS script for Windows installer generation
+- [architect-product/pom.xml](architect-product/pom.xml): Product module POM with installer profiles (DEB, RPM, NSIS)
+- [LICENSE.txt](LICENSE.txt): Eclipse Public License 2.0 text
