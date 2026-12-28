@@ -136,7 +136,6 @@ flowchart TD
 | Workflow | Purpose |
 |---|---|
 | `bump-version.yml` | Automates version bumping across modules |
-| `build-dependabot.yml` | Handles Dependabot-triggered builds |
 | `create-release-tagged.yml` | Creates releases from specific tags |
 | `delete-old-draft-releases.yml` | Cleans up stale draft releases |
 | `jira-description-to-pr.yml` | Copies JIRA ticket description into PR body |
