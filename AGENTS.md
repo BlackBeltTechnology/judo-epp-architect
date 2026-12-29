@@ -100,7 +100,7 @@ The product module pulls in all external Eclipse features (EMF, Sirius, Xtext, J
 
 - **Maven 3.9.9** — Build orchestration
 - **Surefire 3.5.1** — Test execution
-- **JaCoCo 0.8.12** — Code coverage
+- **JaCoCo 0.8.16** — Code coverage
 - **SonarQube** (via sonar-maven-plugin 3.9.1.2184) — Static analysis
 - **Logback 1.5.12 / SLF4J 2.0.16** — Logging
 - **fix-info-plist-maven-plugin** — macOS Info.plist post-processing
